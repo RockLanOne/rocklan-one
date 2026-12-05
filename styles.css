@@ -161,3 +161,16 @@ a{color:inherit}
 /* Centered card text (Services page) */
 .cards-center .card{text-align:center}
 .cards-center .card p{text-align:center}
+
+/* RL1 Radio mini player, on every page */
+body{padding-bottom:78px}
+#rl1-mini{position:fixed;left:0;right:0;bottom:0;z-index:999;background:rgba(8,8,10,.97);border-top:2px solid #d21f3c;display:flex;align-items:center;gap:12px;padding:10px 16px;font-family:inherit}
+#rl1-mini-cover{width:46px;height:46px;border-radius:6px;object-fit:cover;background:#1a1a1e;flex:none}
+#rl1-mini-play{width:46px;height:46px;border-radius:50%;border:none;background:#d21f3c;color:#fff;font-size:17px;line-height:1;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+#rl1-mini-play:hover{background:#b51630}
+#rl1-mini-meta{min-width:0;flex:1}
+#rl1-mini-station{margin:0;font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#e3c98a;white-space:nowrap}
+#rl1-mini-station .live{display:inline-block;background:#d21f3c;color:#fff;border-radius:3px;padding:1px 6px;margin-right:7px;letter-spacing:.14em}
+#rl1-mini-track{margin:1px 0 0;font-size:.95rem;color:#f5f0ea;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rl1-mini-track .artist{color:#c9bcb4}
+@media (max-width:560px){ #rl1-mini-track{font-size:.88rem} #rl1-mini{padding:9px 12px;gap:10px} }

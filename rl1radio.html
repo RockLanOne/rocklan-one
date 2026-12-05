@@ -151,7 +151,7 @@ gtag('config', 'G-T893PP3RGW');
 .rl1-home #rl1-mini-track .artist{color:#c9bcb4}
 @media (max-width:560px){ .rl1-home #rl1-mini-track{font-size:.88rem} .rl1-home #rl1-mini{padding:9px 12px;gap:10px} }
 /* Adaptation of the RL1 homepage's body{padding-bottom:78px}: keeps the fixed mini player from covering the flagship footer on this page only. */
-.site-footer{margin-bottom:78px}
+
 /* Flagship styles.css neutralization, so the duplicate renders exactly like rl1radio.com */
 .rl1-home header.hero{background:transparent}
 .rl1-home header.hero h1{color:var(--text)}
@@ -274,26 +274,6 @@ gtag('config', 'G-T893PP3RGW');
   </div>
 </section>
 
-<section id="join">
-  <div class="wrap">
-    <div class="joincard">
-      <p class="kick">Stay In Rotation</p>
-      <p class="joinsub">New music, rotation openings, and show announcements from RockLan One Radio, straight to your inbox.</p>
-      <div class="ml-form-embed" data-account="3554555:w2t9d0k7z2" data-form="6142053:d3h9w2"></div>
-    </div>
-  </div>
-</section>
-<!-- MailerLite Universal -->
-<script>
-(function(m,a,i,l,e,r){ m['MailerLiteObject']=e;function f(){
-var c={ a:arguments,q:[]};var r=this.push(c);return "number"!=typeof r?r:f.bind(c.q);}
-f.q=f.q||[];m[e]=m[e]||f.bind(f.q);m[e].q=m[e].q||f.q;r=a.createElement(i);
-var _=a.getElementsByTagName(i)[0];r.async=1;r.src=l+'?v'+(~~(new Date().getTime()/1000000));
-_.parentNode.insertBefore(r,_);})(window, document, 'script', 'https://static.mailerlite.com/js/universal.js', 'ml');
-
-var ml_account = ml('accounts', '3554555', 'w2t9d0k7z2', 'load');
-</script>
-<!-- End MailerLite Universal -->
 <script>
 (function(){
   var HISTORY_URL = "https://public.radio.co/stations/sb1dbca814/history";
@@ -446,33 +426,6 @@ var ml_account = ml('accounts', '3554555', 'w2t9d0k7z2', 'load');
 })();
 </script>
 
-<script>
-(function(){
-  function paint(){
-    var inputs = document.querySelectorAll('.joincard .ml-form-embed input');
-    for (var i = 0; i < inputs.length; i++) {
-      var el = inputs[i];
-      el.style.setProperty('background', '#1a1a1e', 'important');
-      el.style.setProperty('background-color', '#1a1a1e', 'important');
-      el.style.setProperty('border', '1px solid #33333c', 'important');
-      el.style.setProperty('color', '#f5f0ea', 'important');
-      el.style.setProperty('-webkit-text-fill-color', '#f5f0ea', 'important');
-    }
-    if (inputs.length && !document.getElementById('join-ph-style')) {
-      var wrap = document.querySelector('.joincard .ml-form-embedWrapper');
-      var anc = wrap;
-      while (anc && !anc.id) anc = anc.parentElement;
-      var sel = anc && anc.id ? '#' + anc.id + ' input::placeholder' : '.joincard input::placeholder';
-      var st = document.createElement('style');
-      st.id = 'join-ph-style';
-      st.textContent = sel + '{color:#8a7f72!important;-webkit-text-fill-color:#8a7f72!important}';
-      document.head.appendChild(st);
-    }
-  }
-  var ticks = 0;
-  var timer = setInterval(function(){ paint(); if (++ticks > 30) clearInterval(timer); }, 400);
-})();
-</script>
 </div>
 <footer class="site-footer"><div class="wrap">
 <div class="name">RockLan One Marketing Agency</div>

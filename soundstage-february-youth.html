@@ -113,5 +113,66 @@ gtag('config', 'G-T893PP3RGW');
 <div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
 <div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
 </div></footer>
+<!-- RL1 persistent mini player -->
+<div id="rl1-mini" role="region" aria-label="RockLan One Radio player">
+  <button id="rl1-mini-play" aria-label="Play RockLan One Radio live stream">&#9654;</button>
+  <img id="rl1-mini-cover" src="images/rocklan-one-radio-og-image.jpg" alt="Cover art for the song now playing on RockLan One Radio">
+  <div id="rl1-mini-meta">
+    <p id="rl1-mini-station"><span class="live">Live</span>RockLan One Radio</p>
+    <p id="rl1-mini-track">Press play to listen live</p>
+  </div>
+  <audio id="rl1-mini-audio" preload="none"></audio>
+</div>
+<script>
+(function(){
+  var streamUrl = "https://s2.radio.co/sb1dbca814/listen";
+  var audio = document.getElementById('rl1-audio') || document.getElementById('rl1-mini-audio');
+  var btn = document.getElementById('rl1-mini-play');
+  var trackEl = document.getElementById('rl1-mini-track');
+  var coverEl = document.getElementById('rl1-mini-cover');
+  function setUi(){
+    var isPlaying = !audio.paused && !audio.ended;
+    btn.innerHTML = isPlaying ? '&#10073;&#10073;' : '&#9654;';
+    btn.setAttribute('aria-label', isPlaying ? 'Stop RockLan One Radio live stream' : 'Play RockLan One Radio live stream');
+  }
+  btn.addEventListener('click', function(){
+    if (audio.paused || audio.ended) {
+      if (!audio.getAttribute('src')) { audio.src = streamUrl; }
+      audio.load();
+      var p = audio.play();
+      if (p && p.catch) { p.catch(function(){ trackEl.textContent = 'The stream could not start. Try again in a moment.'; setUi(); }); }
+    } else {
+      audio.pause();
+      setTimeout(function(){
+        if (audio.paused) { audio.removeAttribute('src'); audio.load(); }
+        setUi();
+      }, 250);
+    }
+    setUi();
+  });
+  ['playing','pause','ended','error'].forEach(function(ev){ audio.addEventListener(ev, setUi); });
+  setUi();
+  var NP_URL = "https://public.radio.co/stations/sb1dbca814/status";
+  function poll(){
+    fetch(NP_URL, {cache: "no-store"})
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        var ct = data && data.current_track;
+        if (!ct || !ct.title) return;
+        var full = ct.title, title = full, artist = ct.artist || "";
+        if (!artist && full.indexOf(" - ") > 0) { var parts = full.split(" - "); artist = parts.shift(); title = parts.join(" - "); }
+        trackEl.innerHTML = "";
+        var t = document.createElement('span'); t.textContent = title;
+        trackEl.appendChild(t);
+        if (artist) { var a = document.createElement('span'); a.className = 'artist'; a.textContent = ' · ' + artist; trackEl.appendChild(a); }
+        var art = ct.artwork_url || ct.artwork_url_large;
+        if (art) coverEl.setAttribute('src', art);
+      })
+      .catch(function(){});
+  }
+  poll();
+  setInterval(poll, 20000);
+})();
+</script>
 </body>
 </html>
