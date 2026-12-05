@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://www.rocklanone.com/og-image.jpg">
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
 <script type="text/javascript" language="javascript" src="https://hello.citrus3.com:2020/dist/widgets.js" defer></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
@@ -29,6 +29,135 @@ gtag('js', new Date());
 gtag('config', 'G-T893PP3RGW');
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com"}</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+/* RL1 Radio homepage styles, scoped under .rl1-home so they cannot leak into the flagship site styles. */
+.rl1-home{--bg:#0b0b0d; --surface:#141417; --surface2:#1b1b1f; --text:#f4f1ea; --muted:#b8b3a7;
+    --accent:#c8102e; --accent2:#e01e2b; --border:#2a2a30;}
+.rl1-home *{margin:0;padding:0;box-sizing:border-box}
+.rl1-home{background:var(--bg);color:var(--text);font-family:'Montserrat',Arial,sans-serif;line-height:1.6}
+.rl1-home a{color:var(--accent2)}
+.rl1-home .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.rl1-home nav{position:sticky;top:0;z-index:50;background:rgba(11,11,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.rl1-home nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:10px}
+.rl1-home .brand{font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text);text-decoration:none}
+.rl1-home .brandlogo{height:100px;width:auto;display:block}
+.rl1-home .brand span{color:var(--accent)}
+.rl1-home .navlinks{display:flex;gap:18px;flex-wrap:wrap}
+.rl1-home .navlinks a{color:var(--muted);text-decoration:none;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+.rl1-home .navlinks a:hover{color:var(--accent2)}
+.rl1-home header.hero{padding:56px 0 8px;text-align:center}
+.rl1-home .kicker{color:var(--accent);letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+.rl1-home h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.08;letter-spacing:.02em;text-transform:uppercase}
+.rl1-home .hero p.lede{color:var(--muted);font-size:1.12rem;max-width:720px;margin:18px auto 0}
+.rl1-home .heroimg{margin:34px auto 0;max-width:1080px}
+.rl1-home .heroimg img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--border)}
+.rl1-home section{padding:52px 0 8px}
+.rl1-home h2{font-size:clamp(1.5rem,3.4vw,2.1rem);text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.rl1-home h2 .accent{color:var(--accent)}
+.rl1-home .section-lede{color:var(--muted);max-width:760px;margin-bottom:22px}
+.rl1-home .playerbox{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:26px;max-width:760px;margin:0 auto}
+.rl1-home .historybox{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:26px}
+.rl1-home .livebadge{display:inline-block;background:var(--accent);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.rl1-home .pbrand{font-size:1.3rem;font-weight:700;letter-spacing:.04em;margin-top:14px}
+.rl1-home .ptag{color:var(--muted);font-size:.92rem;letter-spacing:.08em;text-transform:uppercase}
+.rl1-home .npwrap{display:flex;align-items:center;gap:24px;justify-content:center;margin:24px 0 6px;text-align:left}
+.rl1-home .npcover{width:500px;height:500px;max-width:100%;border-radius:12px;border:1px solid var(--border);object-fit:cover;background:var(--surface2);flex:none}
+.rl1-home .npmeta{min-width:0}
+.rl1-home .nplabel{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent2);margin-bottom:6px}
+.rl1-home .nptitle{font-size:1.7rem;font-weight:700;line-height:1.2}
+.rl1-home .npartist{color:var(--muted);font-size:1.05rem;margin-top:4px}
+.rl1-home .playbtn{width:66px;height:66px;border-radius:50%;border:none;background:var(--accent);color:#fff;font-size:1.35rem;cursor:pointer;margin-top:16px}
+.rl1-home .playbtn:hover{background:var(--accent2)}
+.rl1-home .playerstatus{color:var(--muted);font-size:.9rem;margin-top:10px}
+.rl1-home .recent{max-width:640px;margin:24px auto 0;text-align:left}
+.rl1-home .recent h3{font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent2);margin-bottom:6px;text-align:center}
+@media(max-width:560px){
+  .rl1-home .npwrap{flex-direction:column;text-align:center}
+  .rl1-home .npmeta{text-align:center}
+  .rl1-home .npcover{width:min(320px,100%);height:auto;aspect-ratio:1/1}
+}
+.rl1-home .rrow{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--border)}
+.rl1-home .rrow:last-child{border-bottom:none}
+.rl1-home .rrow img{width:44px;height:44px;border-radius:6px;object-fit:cover;border:1px solid var(--border);flex:none}
+.rl1-home .rrow .rt{font-weight:600;line-height:1.25}
+.rl1-home .rrow .ra{color:var(--muted);font-size:.9rem}
+.rl1-home .rrow .rtime{margin-left:auto;color:var(--muted);font-size:.82rem;white-space:nowrap}
+.rl1-home .rempty{color:var(--muted)}
+.rl1-home .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:860px){
+  .rl1-home .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .rl1-home .grid{grid-template-columns:1fr}
+}
+.rl1-home .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+.rl1-home .card img{width:100%;height:auto;display:block;border-radius:8px;margin-bottom:14px}
+.rl1-home .badgemark{width:210px;max-width:60vw;height:auto;border-radius:50%;margin:0 auto 22px;display:block}
+.rl1-home .card h3{font-size:1.12rem;margin-bottom:6px}
+.rl1-home .card p{color:var(--muted);font-size:.97rem}
+.rl1-home .card .price{font-size:1.7rem;color:var(--accent2);margin:4px 0 8px}
+.rl1-home .btn{display:inline-block;background:var(--accent);color:#ffffff;text-decoration:none;font-weight:bold;padding:13px 26px;border-radius:8px;letter-spacing:.04em;margin-top:14px}
+.rl1-home .btn:hover{background:var(--accent2)}
+.rl1-home .btn.ghost{background:transparent;color:var(--accent2);border:1px solid var(--accent)}
+.rl1-home .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.rl1-home .split.stack{grid-template-columns:1fr}
+.rl1-home #about .split p{text-align:justify}
+@media(max-width:760px){
+  .rl1-home .split{grid-template-columns:1fr}
+}
+.rl1-home .split img{width:100%;height:auto;border-radius:10px;border:1px solid var(--border);display:block}
+.rl1-home ul.req{list-style:none;margin-top:8px}
+.rl1-home ul.req li{padding:7px 0;border-bottom:1px solid var(--border);color:var(--muted)}
+.rl1-home ul.req li strong{color:var(--text)}
+.rl1-home footer{margin-top:64px;border-top:1px solid var(--border);padding:34px 0 44px;text-align:center;color:var(--muted);font-size:.95rem}
+.rl1-home footer a{color:var(--accent2);text-decoration:none}
+.rl1-home .tagline{color:var(--accent);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;margin-bottom:10px}
+.rl1-home .joincard{background:#101014;border:1px solid #26262e;border-top:3px solid #d21f3c;border-radius:14px;padding:28px 22px;max-width:640px;margin:0 auto;text-align:center}
+.rl1-home .joincard{max-width:880px;padding:20px 22px;text-align:left}
+.rl1-home .joinsub{color:#b8aa9e;margin:0 0 12px;font-size:.95rem}
+.rl1-home .joincard .ml-form-embedWrapper{max-width:100%!important;width:100%!important;margin:0!important}
+.rl1-home .joincard .ml-form-embedBody{padding:16px 18px 6px!important;display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 14px}
+.rl1-home .joincard .ml-form-embedContent{display:none!important}
+.rl1-home .joincard .ml-form-formContent{flex:1 1 320px;display:flex;flex-wrap:wrap;gap:10px;margin:0!important}
+.rl1-home .joincard .ml-form-fieldRow{flex:1 1 150px;margin:0!important}
+.rl1-home .joincard .ml-form-recaptchaRow{flex:1 1 100%;margin:2px 0 0!important}
+.rl1-home .joincard .ml-form-embedSubmit{flex:0 0 auto;margin:0!important}
+.rl1-home .joincard .ml-form-embedSubmit button{width:auto!important;padding-left:26px!important;padding-right:26px!important}
+@media(max-width:640px){
+  .rl1-home .joincard .ml-form-embedBody{flex-direction:column}
+  .rl1-home .joincard .ml-form-embedSubmit button{width:100%!important}
+}
+.rl1-home .joincard .ml-form-embedBody form{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-start;width:100%}
+.rl1-home .joincard .ml-form-embedBody form .ml-form-formContent{flex:1 1 100%;order:1}
+.rl1-home .joincard .ml-form-embedBody form .ml-form-recaptchaRow{flex:0 1 auto;order:2}
+.rl1-home .joincard .ml-form-embedBody form .ml-form-embedSubmit{flex:0 0 auto;order:3}
+.rl1-home .joincard .ml-form-embedSubmit{position:static!important;width:auto!important;margin:0 0 0 auto!important}
+.rl1-home .joincard .ml-form-embedWrapper, .rl1-home .joincard .ml-form-embedBody{background:#101014!important;border-color:#26262e!important}
+.rl1-home .joincard .ml-form-fieldRow input{background:#1a1a1e!important;border:1px solid #33333c!important;color:#f5f0ea!important}
+.rl1-home .joincard .ml-form-fieldRow input::placeholder{color:#8a7f72!important}
+.rl1-home .joincard .ml-form-fieldRow label, .rl1-home .joincard .ml-form-checkboxRow label, .rl1-home .joincard .ml-form-embedBody p, .rl1-home .joincard .ml-form-successContent h4, .rl1-home .joincard .ml-form-successContent p{color:#f5f0ea!important}
+.rl1-home .joincard .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent .ml-form-fieldRow .ml-field-group input, .rl1-home .joincard .ml-form-embedBody input[type="email"], .rl1-home .joincard .ml-form-embedBody input[type="text"]{background:#1a1a1e!important;background-color:#1a1a1e!important;border:1px solid #33333c!important;color:#f5f0ea!important;-webkit-text-fill-color:#f5f0ea!important}
+.rl1-home .joincard .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent .ml-form-fieldRow .ml-field-group input::placeholder{color:#8a7f72!important;-webkit-text-fill-color:#8a7f72!important}
+.rl1-home .joincard .kick{color:#d21f3c;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin:0 0 10px}
+.rl1-home #rl1-mini{position:fixed;left:0;right:0;bottom:0;z-index:999;background:rgba(8,8,10,.97);border-top:2px solid #d21f3c;display:flex;align-items:center;gap:12px;padding:10px 16px;font-family:inherit}
+.rl1-home #rl1-mini-cover{width:46px;height:46px;border-radius:6px;object-fit:cover;background:#1a1a1e;flex:none}
+.rl1-home #rl1-mini-play{width:46px;height:46px;border-radius:50%;border:none;background:#d21f3c;color:#fff;font-size:17px;line-height:1;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+.rl1-home #rl1-mini-play:hover{background:#b51630}
+.rl1-home #rl1-mini-meta{min-width:0;flex:1}
+.rl1-home #rl1-mini-station{margin:0;font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#e3c98a;white-space:nowrap}
+.rl1-home #rl1-mini-station .live{display:inline-block;background:#d21f3c;color:#fff;border-radius:3px;padding:1px 6px;margin-right:7px;letter-spacing:.14em}
+.rl1-home #rl1-mini-track{margin:1px 0 0;font-size:.95rem;color:#f5f0ea;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rl1-home #rl1-mini-track .artist{color:#c9bcb4}
+@media (max-width:560px){ .rl1-home #rl1-mini-track{font-size:.88rem} .rl1-home #rl1-mini{padding:9px 12px;gap:10px} }
+/* Adaptation of the RL1 homepage's body{padding-bottom:78px}: keeps the fixed mini player from covering the flagship footer on this page only. */
+.site-footer{margin-bottom:78px}
+/* Flagship styles.css neutralization, so the duplicate renders exactly like rl1radio.com */
+.rl1-home header.hero{background:transparent}
+.rl1-home header.hero h1{color:var(--text)}
+.rl1-home .btn{border:none;text-transform:none}
+.rl1-home .card p{text-align:left}
+</style>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -45,49 +174,310 @@ gtag('config', 'G-T893PP3RGW');
 </div></header>
 <img class="page-banner" src="images/rl1radio-00-Radio.png" alt="RockLan One Radio promotional banner featuring a professional radio studio, microphone, mixing console, headphones, smartphone, and city skyline, with text promoting Hip-Hop, R&amp;B, and independent music.">
 
-<div class="marquee-band"><span>ROCKLAN ONE RADIO</span><span>ROCKLAN ONE RADIO</span><span>ROCKLAN ONE RADIO</span></div>
-<section class="hero"><div class="wrap">
-<div class="kicker">RockLan One Radio</div>
-<h1>RockLan One Radio</h1>
-<p class="lede">RockLan One Radio, also known as RL1 Radio, is an independent Hip-Hop and R&amp;B radio platform and cultural media network built to spotlight emerging artists, deliver chart driven programming, and lead music industry conversations. The station blends today’s biggest hits with curated urban sounds, including Hip-Hop, R&amp;B, Dance, and trending Billboard favorites, creating an immersive listening experience for a global audience. RockLan One Radio also serves as a trusted source for music industry interviews, cultural commentary, and in depth discussions with artists, executives, and tastemakers shaping the future of music. Positioned as The Foundation Of The New Industry, RL1 Radio connects sound, culture, and conversation into one powerful media ecosystem.</p>
-</div></section>
+<div class="rl1-home">
+<header class="hero" id="top">
+  <div class="wrap">
+    <img class="badgemark" src="images/rocklan-one-radio-rl1-logo.png" alt="RockLan One Radio, RL1 Radio logo">
+    <div class="kicker">RL1 Radio · Broadcasting 24/7</div>
+    <h1>RockLan One Radio</h1>
+    <p class="lede">An independent Hip-Hop and R&amp;B radio platform built to spotlight emerging artists, deliver chart driven programming, and lead the conversations shaping the future of music.</p>
+    <div class="heroimg"><img src="images/rocklan-one-radio-hero-banner.jpg" alt="RockLan One Radio promotional banner with a professional radio studio, microphone, mixing console, and headphones"></div>
+  </div>
+</header>
 
-<section class="section"><div class="wrap center">
-<a href="https://www.rl1radio.com" target="_blank" rel="noopener"><img src="images/rocklanone-RL1-Radio33-copy.jpg" alt="RockLan One Radio promotional graphic showing three smartphones with music, podcast, and playlist app screens, featuring Hip-Hop, R&amp;B, and urban entertainment content."></a>
-<h2>Now Playing</h2>
-<div class="embed-wrap"><script src="https://embed.radio.co/player/161dd45.js"></script></div>
-<h2>Last 20 Songs Played</h2>
-<div class="embed-wrap"><script src="https://embed.radio.co/embed/sb1dbca814/history.js?l=20"></script></div>
-<p><a class="btn" href="https://www.rl1radio.com" target="_blank" rel="noopener">GO TO OFFICIAL WEBSITE - www.RL1RADIO.com</a></p>
-</div></section>
-<section class="section"><div class="wrap">
-<h2>RockLan One Radio Featured Shows</h2>
-<div class="grid grid-3"><div class="card"><img src="images/rl1radioschedule-Worst-Behavior-Show-RL1-Radio.png" alt="Cartoon illustration of a mischievous, red demon character with black horns, a devilish tail, a big grinning mouth, and one eye winking, standing above the words &#x27;Worst Behavior&#x27; in bold red letters. The text &#x27;Entertainment, Music and Real Talk...&#x27; appears above in black."><div class="card-body"><div class="card-kicker">Featured Show</div><h3>WORST BEHAVIOR SHOW</h3><p class="card-sub">CURATOR - ROCKLAN ONE</p></div></div>
-<div class="card"><img src="images/rl1radioschedule-New-Rhyme-Cinema-RL1-Radio.png" alt="New Rhyme Cinema RL1 Radio show graphic"><div class="card-body"><div class="card-kicker">Featured Show</div><h3>NEW RHYME CINEMA</h3><p class="card-sub">CURATOR - DJ FILTHY RICH</p></div></div>
-<div class="card"><img src="images/rl1radioschedule-Hip-Hop-Indie-Nation-RL1-Radio.png" alt="Graphic design featuring multiple black and white speakers forming a cloud, with blue bubbles and red accents, next to the text &#x27;HIP-HOP INDIE NATION&#x27; in bold, dark red and black letters."><div class="card-body"><div class="card-kicker">Featured Show</div><h3>HIP-HOP INDIE NATION</h3><p class="card-sub">CURATOR - ROCKLAN ONE</p></div></div>
-<div class="card"><img src="images/rl1radioschedule-Bad-Medicine-Show-RL1-Radio.png" alt="A red capsule pill filled with small red hearts spilling out of the open end, with red text above that reads, &#x27;Love, Life and Relationships Bad Medicine.&#x27;"><div class="card-body"><div class="card-kicker">Featured Show</div><h3>BAD MEDICINE SHOW</h3></div></div>
-<div class="card"><img src="images/rl1radioschedule-Upside-Down-RL1-Radio.png" alt="Bold black and white graphic with the words &#x27;UP SIDE DOWN&#x27; flipped upside down, and a subtitle in red reading &#x27;New perspectives on pop culture&#x27;."><div class="card-body"><div class="card-kicker">Featured Show</div><h3>UPSIDE DOWN SHOW</h3></div></div>
-<div class="card"><img src="images/rl1radioschedule-Priority-Playlist-RL1-Radio.png" alt="Text graphic with words &#x27;RockLan One Priority Playlist&#x27; in bold, black and red letters."><div class="card-body"><div class="card-kicker">Featured Show</div><h3>PRIORITY PLAYLIST</h3><p class="card-sub">CURATOR - ROCKLAN ONE</p></div></div>
-<div class="card"><img src="images/rl1radioschedule-RnB-Experience-RL1-Radio.png" alt="Logos of The RnB Experience, powered by RockLan One, featuring bold red and black text."><div class="card-body"><div class="card-kicker">Featured Show</div><h3>THE RNB EXPERIENCE</h3></div></div>
-<div class="card"><img src="images/rl1radioschedule-Beats-And-Lyrics-RL1-Radio.png" alt="Logo for Beats and Lyrics Radio, featuring white, gray, red, and black text inside a black circle with a red border."><div class="card-body"><div class="card-kicker">Featured Show</div><h3>BEATS AND LYRICS RADIO</h3></div></div></div>
-</div></section>
-<section class="section"><div class="wrap center">
-<a href="https://www.rl1radio.com" target="_blank" rel="noopener"><img src="images/rl1radiorequest-RockLan-One-Radio-23-copy.jpg" alt="RockLan One Radio promotional banner featuring a recording studio, microphone, mixing console, and text promoting the free app, 24/7 live listening, and RL1Radio.com"></a>
-<p><a class="btn" href="https://www.rl1radio.com" target="_blank" rel="noopener">GO TO OFFICIAL WEBSITE - www.RL1RADIO.com</a></p>
-</div></section>
-<div class="marquee-band"><span>ROCKLAN ONE RADIO</span><span>ROCKLAN ONE RADIO</span><span>ROCKLAN ONE RADIO</span></div>
+<section id="listen">
+  <div class="wrap" style="text-align:center">
+    <h2>Listen <span class="accent">Live</span></h2>
+    <p class="section-lede" style="margin-left:auto;margin-right:auto">Press play and you are locked in. RockLan One Radio streams around the clock, blending today&#8217;s biggest hits with curated Hip-Hop, R&amp;B, Dance, and trending favorites.</p>
+    <div class="playerbox">
+      <span class="livebadge">Live</span>
+      <p class="pbrand">RockLan One Radio</p>
+      <p class="ptag">The Foundation Of The New Industry</p>
+      <div class="npwrap">
+        <img class="npcover" id="rl1-cover" src="images/rocklan-one-radio-og-image.jpg" alt="Cover art for the song now playing on RockLan One Radio">
+        <div class="npmeta">
+          <p class="nplabel">Now Playing</p>
+          <p class="nptitle" id="rl1-title">RockLan One Radio</p>
+          <p class="npartist" id="rl1-artist">The Foundation Of The New Industry</p>
+        </div>
+      </div>
+      <button class="playbtn" id="rl1-play" aria-label="Play RockLan One Radio live stream">&#9654;</button>
+      <p class="playerstatus" id="rl1-status">Press play to listen live</p>
+      <audio id="rl1-audio" preload="none"></audio>
+      <div class="recent">
+        <h3>Recently Played</h3>
+        <div id="rl1-recent"><p class="rempty">The last songs on the station will appear here as they play.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="split stack">
+      <img src="images/rocklan-one-radio-radio-promo.jpg" alt="RockLan One Radio banner promoting the free app, 24/7 live listening, and RL1Radio.com">
+      <div>
+        <h2>About The <span class="accent">Station</span></h2>
+        <p style="color:var(--muted)">RockLan One Radio, also known as RL1 Radio, is an independent Hip-Hop and R&amp;B radio platform and cultural media network built to spotlight emerging artists, deliver chart driven programming, and lead music industry conversations. The station blends today&#8217;s biggest hits with curated urban sounds, including Hip-Hop, R&amp;B, Dance, and trending Billboard favorites, creating an immersive listening experience for a global audience.</p>
+        <p style="color:var(--muted);margin-top:14px">RockLan One Radio also serves as a trusted source for music industry interviews, cultural commentary, and in depth discussions with artists, executives, and tastemakers. Positioned as The Foundation Of The New Industry, RL1 Radio connects sound, culture, and conversation into one powerful media ecosystem.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="shows">
+  <div class="wrap">
+    <h2>Featured <span class="accent">Shows</span></h2>
+    <p class="section-lede">Original programming from the RockLan One Radio lineup.</p>
+    <div class="grid">
+      <div class="card"><img src="images/rocklan-one-radio-show-worst-behavior.jpg" alt="Worst Behavior Show artwork"><h3>Worst Behavior Show</h3><p>Curator, RockLan One</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-new-rhyme-cinema.jpg" alt="New Rhyme Cinema artwork"><h3>New Rhyme Cinema</h3><p>Curator, DJ Filthy Rich</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-hiphop-indie-nation.jpg" alt="Hip-Hop Indie Nation artwork"><h3>Hip-Hop Indie Nation</h3><p>Curator, RockLan One</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-bad-medicine.jpg" alt="Bad Medicine Show artwork, Love, Life and Relationships"><h3>Bad Medicine Show</h3><p>RockLan One Radio featured programming.</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-upside-down.jpg" alt="Upside Down Show artwork, New Perspectives on Pop Culture"><h3>Upside Down Show</h3><p>RockLan One Radio featured programming.</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-priority-playlist.jpg" alt="Priority Playlist artwork"><h3>Priority Playlist</h3><p>Curator, RockLan One</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-rnb-experience.jpg" alt="The RNB Experience artwork, powered by RockLan One"><h3>The RNB Experience</h3><p>RockLan One Radio featured programming.</p></div>
+      <div class="card"><img src="images/rocklan-one-radio-show-beats-lyrics.jpg" alt="Beats and Lyrics Radio artwork"><h3>Beats and Lyrics Radio</h3><p>RockLan One Radio featured programming.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Now Playing on RockLan One Radio</div>
+    <h2>Now <span class="accent">Playing</span></h2>
+    <p style="color:var(--muted);max-width:640px">See the records in rotation on the station right now on the Now Playing page.</p>
+    <p style="margin-top:18px"><a class="btn" href="https://rl1radio.com/now-playing.html">View Now Playing</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">RockLan One Radio Rotation</div>
+    <h2>Get Your Music <span class="accent">Played</span></h2>
+    <p style="color:var(--muted);max-width:640px">Weekly rotation at $50 and monthly rotation at $275, with every spin tracked through Digital Radio Tracker. See the packages and what your record needs on the rotation page.</p>
+    <p style="margin-top:18px"><a class="btn" href="https://rl1radio.com/submit-your-music.html">Submit Your Music</a></p>
+  </div>
+</section>
+
+<section id="app">
+  <div class="wrap">
+    <div class="split">
+      <img src="images/rocklan-one-radio-app-promo.jpg" alt="RockLan One Radio app screens showing music, podcast, and playlist features">
+      <div>
+        <h2>The RL1 Radio <span class="accent">App</span></h2>
+        <p style="color:var(--muted)">Take the station with you. The RL1 Radio app puts the live stream, the featured shows, and your song requests in your pocket, free on the App Store. Or listen live right here on this page, broadcasting 24/7.</p>
+        <a class="btn" href="https://apps.apple.com/us/app/rl1-radio/id1514160997" target="_blank" rel="noopener">Download on the App Store</a>
+        <a class="btn ghost" href="#listen">Listen Live Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="joincard">
+      <p class="kick">Stay In Rotation</p>
+      <p class="joinsub">New music, rotation openings, and show announcements from RockLan One Radio, straight to your inbox.</p>
+      <div class="ml-form-embed" data-account="3554555:w2t9d0k7z2" data-form="6142053:d3h9w2"></div>
+    </div>
+  </div>
+</section>
+<!-- MailerLite Universal -->
+<script>
+(function(m,a,i,l,e,r){ m['MailerLiteObject']=e;function f(){
+var c={ a:arguments,q:[]};var r=this.push(c);return "number"!=typeof r?r:f.bind(c.q);}
+f.q=f.q||[];m[e]=m[e]||f.bind(f.q);m[e].q=m[e].q||f.q;r=a.createElement(i);
+var _=a.getElementsByTagName(i)[0];r.async=1;r.src=l+'?v'+(~~(new Date().getTime()/1000000));
+_.parentNode.insertBefore(r,_);})(window, document, 'script', 'https://static.mailerlite.com/js/universal.js', 'ml');
+
+var ml_account = ml('accounts', '3554555', 'w2t9d0k7z2', 'load');
+</script>
+<!-- End MailerLite Universal -->
+<script>
+(function(){
+  var HISTORY_URL = "https://public.radio.co/stations/sb1dbca814/history";
+  var recentEl = document.getElementById('rl1-recent');
+  var FALLBACK = "images/rocklan-one-radio-og-image.jpg";
+  function esc(s){ return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function fmtTime(iso){ if (!iso) return ""; var d = new Date(iso); if (isNaN(d.getTime())) return ""; return d.toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}); }
+  function splitTitle(full){
+    var title = full || "", artist = "";
+    if (title.indexOf(" - ") > 0) { var parts = title.split(" - "); artist = parts.shift(); title = parts.join(" - "); }
+    return { title: title, artist: artist };
+  }
+  function render(tracks){
+    if (!recentEl) return;
+    if (!tracks.length) { recentEl.innerHTML = '<p class="rempty">The last songs on the station will appear here as they play.</p>'; return; }
+    var html = "";
+    tracks.slice(0, 10).forEach(function(t){
+      var st = splitTitle(t.title);
+      html += '<div class="rrow"><img src="' + esc(t.artwork_url || FALLBACK) + '" alt="' + esc(t.title) + ' cover art">'
+        + '<div><div class="rt">' + esc(st.title) + '</div><div class="ra">' + esc(st.artist) + '</div></div>'
+        + '<div class="rtime">' + esc(fmtTime(t.start_time)) + '</div></div>';
+    });
+    recentEl.innerHTML = html;
+  }
+  function poll(){
+    fetch(HISTORY_URL, {cache: "no-store"})
+      .then(function(r){ return r.json(); })
+      .then(function(data){ if (data && Array.isArray(data.tracks)) render(data.tracks); })
+      .catch(function(){});
+  }
+  poll();
+  setInterval(poll, 30000);
+})();
+</script>
+<script>
+(function(){
+  var streamUrl = "https://s2.radio.co/sb1dbca814/listen";
+  var audio = document.getElementById('rl1-audio');
+  var btn = document.getElementById('rl1-play');
+  var status = document.getElementById('rl1-status');
+  function setUi(){
+    var playing = !audio.paused && !audio.ended;
+    btn.innerHTML = playing ? '&#10073;&#10073;' : '&#9654;';
+    btn.setAttribute('aria-label', playing ? 'Stop RockLan One Radio live stream' : 'Play RockLan One Radio live stream');
+    status.textContent = playing ? 'Live now: RockLan One Radio' : 'Press play to listen live';
+  }
+  btn.addEventListener('click', function(){
+    if(audio.paused || audio.ended){
+      if(!audio.getAttribute('src')){ audio.src = streamUrl; }
+      audio.load();
+      var p = audio.play();
+      if(p && p.catch){ p.catch(function(){ status.textContent = 'The stream could not start. Try again in a moment.'; setUi(); }); }
+    } else {
+      audio.pause();
+      setTimeout(function(){
+        if(audio.paused){ audio.removeAttribute('src'); audio.load(); }
+        setUi();
+      }, 250);
+    }
+    setUi();
+  });
+  ['playing','pause','ended'].forEach(function(ev){ audio.addEventListener(ev, setUi); });
+  audio.addEventListener('error', function(){ if(!audio.paused){ status.textContent = 'The stream dropped. Press play to reconnect.'; } setUi(); });
+  setUi();
+  var NP_URL = "https://public.radio.co/stations/sb1dbca814/status";
+  var coverEl = document.getElementById('rl1-cover');
+  var titleEl = document.getElementById('rl1-title');
+  var artistEl = document.getElementById('rl1-artist');
+  function splitTitle(full){
+    var title = full || "", artist = "";
+    if (title.indexOf(" - ") > 0) { var parts = title.split(" - "); artist = parts.shift(); title = parts.join(" - "); }
+    return { title: title, artist: artist };
+  }
+  function poll(){
+    fetch(NP_URL, {cache: "no-store"})
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        var ct = data && data.current_track;
+        if (!ct || !ct.title) return;
+        var st = splitTitle(ct.title);
+        if (titleEl) titleEl.textContent = st.title;
+        if (artistEl) artistEl.textContent = ct.artist || st.artist;
+        if (coverEl) coverEl.setAttribute('src', ct.artwork_url_large || ct.artwork_url || "images/rocklan-one-radio-og-image.jpg");
+      })
+      .catch(function(){});
+  }
+  poll();
+  setInterval(poll, 20000);
+})();
+</script>
+<!-- RL1 persistent mini player -->
+<div id="rl1-mini" role="region" aria-label="RockLan One Radio player">
+  <button id="rl1-mini-play" aria-label="Play RockLan One Radio live stream">&#9654;</button>
+  <img id="rl1-mini-cover" src="images/rocklan-one-radio-og-image.jpg" alt="Cover art for the song now playing on RockLan One Radio">
+  <div id="rl1-mini-meta">
+    <p id="rl1-mini-station"><span class="live">Live</span>RockLan One Radio</p>
+    <p id="rl1-mini-track">Press play to listen live</p>
+  </div>
+  <audio id="rl1-mini-audio" preload="none"></audio>
+</div>
+<script>
+(function(){
+  var streamUrl = "https://s2.radio.co/sb1dbca814/listen";
+  var audio = document.getElementById('rl1-audio') || document.getElementById('rl1-mini-audio');
+  var btn = document.getElementById('rl1-mini-play');
+  var trackEl = document.getElementById('rl1-mini-track');
+  var coverEl = document.getElementById('rl1-mini-cover');
+  function setUi(){
+    var isPlaying = !audio.paused && !audio.ended;
+    btn.innerHTML = isPlaying ? '&#10073;&#10073;' : '&#9654;';
+    btn.setAttribute('aria-label', isPlaying ? 'Stop RockLan One Radio live stream' : 'Play RockLan One Radio live stream');
+  }
+  btn.addEventListener('click', function(){
+    if (audio.paused || audio.ended) {
+      if (!audio.getAttribute('src')) { audio.src = streamUrl; }
+      audio.load();
+      var p = audio.play();
+      if (p && p.catch) { p.catch(function(){ trackEl.textContent = 'The stream could not start. Try again in a moment.'; setUi(); }); }
+    } else {
+      audio.pause();
+      setTimeout(function(){
+        if (audio.paused) { audio.removeAttribute('src'); audio.load(); }
+        setUi();
+      }, 250);
+    }
+    setUi();
+  });
+  ['playing','pause','ended','error'].forEach(function(ev){ audio.addEventListener(ev, setUi); });
+  setUi();
+  var NP_URL = "https://public.radio.co/stations/sb1dbca814/status";
+  function poll(){
+    fetch(NP_URL, {cache: "no-store"})
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        var ct = data && data.current_track;
+        if (!ct || !ct.title) return;
+        var full = ct.title, title = full, artist = ct.artist || "";
+        if (!artist && full.indexOf(" - ") > 0) { var parts = full.split(" - "); artist = parts.shift(); title = parts.join(" - "); }
+        trackEl.innerHTML = "";
+        var t = document.createElement('span'); t.textContent = title;
+        trackEl.appendChild(t);
+        if (artist) { var a = document.createElement('span'); a.className = 'artist'; a.textContent = ' · ' + artist; trackEl.appendChild(a); }
+        var art = ct.artwork_url || ct.artwork_url_large;
+        if (art) coverEl.setAttribute('src', art);
+      })
+      .catch(function(){});
+  }
+  poll();
+  setInterval(poll, 20000);
+})();
+</script>
+
+<script>
+(function(){
+  function paint(){
+    var inputs = document.querySelectorAll('.joincard .ml-form-embed input');
+    for (var i = 0; i < inputs.length; i++) {
+      var el = inputs[i];
+      el.style.setProperty('background', '#1a1a1e', 'important');
+      el.style.setProperty('background-color', '#1a1a1e', 'important');
+      el.style.setProperty('border', '1px solid #33333c', 'important');
+      el.style.setProperty('color', '#f5f0ea', 'important');
+      el.style.setProperty('-webkit-text-fill-color', '#f5f0ea', 'important');
+    }
+    if (inputs.length && !document.getElementById('join-ph-style')) {
+      var wrap = document.querySelector('.joincard .ml-form-embedWrapper');
+      var anc = wrap;
+      while (anc && !anc.id) anc = anc.parentElement;
+      var sel = anc && anc.id ? '#' + anc.id + ' input::placeholder' : '.joincard input::placeholder';
+      var st = document.createElement('style');
+      st.id = 'join-ph-style';
+      st.textContent = sel + '{color:#8a7f72!important;-webkit-text-fill-color:#8a7f72!important}';
+      document.head.appendChild(st);
+    }
+  }
+  var ticks = 0;
+  var timer = setInterval(function(){ paint(); if (++ticks > 30) clearInterval(timer); }, 400);
+})();
+</script>
+</div>
 <footer class="site-footer"><div class="wrap">
 <div class="name">RockLan One Marketing Agency</div>
 <div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
-<div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a><br>P: (404) 867-3133<br>IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a><br><a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
-<nav>
-<a href="services.html">Services</a>
-<a href="events.html">Events</a>
-<a href="rl1radio.html">Radio</a>
-<a href="rocklan-one-magazine.html">Magazine</a>
-<a href="contact-us.html">Contact Us</a>
-</nav>
-<div class="fine">&copy; 2026 RockLan One Marketing Agency. All rights reserved.</div>
+<div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
 </div></footer>
 </body>
 </html>
