@@ -178,3 +178,8 @@ body{padding-bottom:78px}
 
 /* Forms beside a flyer fill their column */
 .split .form-box{max-width:none;margin:0}
+
+/* Red full width band and left aligned Next Show block */
+.band-red{background:var(--red)}
+.split .next-show p{text-align:left}
+.split .next-show .countdown{justify-content:flex-start}
