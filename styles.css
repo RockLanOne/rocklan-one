@@ -51,8 +51,8 @@ a{color:inherit}
 .center p{margin-left:auto;margin-right:auto}
 
 /* Marquee band */
-.marquee-band{background:var(--red);color:var(--white);overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:17px}
-.marquee-band span{display:inline-block;padding-right:48px}
+.marquee-band{background:var(--red);color:var(--white);padding:12px 20px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:17px;text-align:center}
+
 
 /* Next show banner */
 .next-show{text-align:center;padding:8px 0 0;margin:0 auto;max-width:860px}
@@ -152,3 +152,12 @@ a{color:inherit}
 .wrap-wide{max-width:none;margin:0 auto;padding:0 24px}
 /* Red band headings */
 .cta-band h2{font-family:'Montserrat',Arial,sans-serif;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--white);margin-bottom:8px}
+
+/* First section splits matched to the original site */
+.rule-red{border:none;border-top:2px solid var(--red);margin:24px 0}
+.split .next-show{text-align:left}
+.mag-title{font-family:'Montserrat',Arial,sans-serif;font-size:clamp(1.6rem,3vw,2rem);line-height:1.15;font-weight:700;color:var(--white);margin:18px 0 14px}
+
+/* Centered card text (Services page) */
+.cards-center .card{text-align:center}
+.cards-center .card p{text-align:center}
