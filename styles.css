@@ -175,3 +175,6 @@ body{padding-bottom:78px}
 #rl1-mini-track{margin:1px 0 0;font-size:.95rem;color:#f5f0ea;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #rl1-mini-track .artist{color:#c9bcb4}
 @media (max-width:560px){ #rl1-mini-track{font-size:.88rem} #rl1-mini{padding:9px 12px;gap:10px} }
+
+/* Forms beside a flyer fill their column */
+.split .form-box{max-width:none;margin:0}
