@@ -183,3 +183,6 @@ body{padding-bottom:78px}
 .band-red{background:var(--red)}
 .split .next-show p{text-align:left}
 .split .next-show .countdown{justify-content:flex-start}
+
+/* Dark text on the white Strategy container */
+.strategy-dark,.strategy-dark h2,.strategy-dark p{color:#141414}
