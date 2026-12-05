@@ -61,7 +61,7 @@ gtag('config', 'G-T893PP3RGW');
 <section class="section"><div class="wrap">
 <div class="card"><div class="card-body">
 <h3>Good To Know</h3>
-<p>Your performance slot is confirmed once your payment is received through the payment page our team emails you after your intake, and our team emails your confirmation. Artists are responsible for arranging and covering their own travel, local transportation, and lodging for every RockLan One event. Questions before you pay: reach us through the <a href="contact-us.html">Contact page</a>.</p>
+<p>Your performance slot is confirmed once your intake and your payment are both complete. If your set time has not yet been confirmed when you submit, it will be confirmed by email once your payment is complete.</p>
 </div></div>
 </div></section>
 <section class="section" id="register"><div class="wrap">
@@ -77,7 +77,7 @@ gtag('config', 'G-T893PP3RGW');
 <label>Artist Name <span class="req">*</span></label>
 <input type="text" name="Artist Name" required>
 <label>Instagram <span class="req">*</span></label>
-<input type="text" name="Instagram" placeholder="@handle" required>
+<input type="text" name="Instagram" required>
 <label>Email <span class="req">*</span></label>
 <input type="email" name="Email" required>
 <label>Phone <span class="req">*</span></label>
@@ -85,22 +85,23 @@ gtag('config', 'G-T893PP3RGW');
 <label>Location (City / State) <span class="req">*</span></label>
 <input type="text" name="Location" required>
 <label>Music Genre <span class="req">*</span></label>
-<div class="options">
-<label><input type="radio" name="Music Genre" value="Hip-Hop (Rap)" required> Hip-Hop (Rap)</label>
-<label><input type="radio" name="Music Genre" value="R&amp;B"> R&amp;B</label>
-<label><input type="radio" name="Music Genre" value="Pop"> Pop</label>
-<label><input type="radio" name="Music Genre" value="Alternative"> Alternative</label>
-</div>
+<select name="Music Genre" required>
+<option value="">Select a genre</option>
+<option>Hip-Hop (Rap)</option>
+<option>R&amp;B</option>
+<option>Pop</option>
+<option>Alternative</option>
+</select>
 <label>Link To Your Music (For Review)</label>
-<input type="text" name="Music Link" placeholder="https://">
+<input type="url" name="Music Link">
 <label>Website</label>
-<input type="text" name="Website" placeholder="https://">
+<input type="url" name="Website">
 <div class="section-head">Performance Details</div>
-<label>Event You Are Registering For <span class="req">*</span></label>
+<label>Event Interest <span class="req">*</span></label>
 <div class="options">
-<label><input type="radio" name="Event Interest" value="Priority Playlist SoundStage, January 2027, Atlanta" required checked> January 2027, Atlanta: Priority Playlist SoundStage</label>
+<label><input type="radio" name="Event Interest" value="Priority Playlist SoundStage, January 2027, Atlanta" required checked> Priority Playlist SoundStage, January 2027, Atlanta</label>
 </div>
-<label>Select Your Performance Set <span class="req">*</span></label>
+<label>Performance Set <span class="req">*</span></label>
 <div class="options">
 <label><input type="radio" name="Performance Set" value="Starter – 1 Song Set, $40 (4 Minutes Max)" required> Starter – 1 Song Set, $40 (4 Minutes Max)</label>
 <label><input type="radio" name="Performance Set" value="Standard – 2 Songs Set, $50 (7 Minutes Max)"> Standard – 2 Songs Set, $50 (7 Minutes Max)</label>
@@ -108,12 +109,11 @@ gtag('config', 'G-T893PP3RGW');
 <label><input type="radio" name="Performance Set" value="Headliner – Headliner Set, $200 (12 Minutes Max)"> Headliner – Headliner Set, $200 (12 Minutes Max)</label>
 </div>
 <div class="section-head">Anything Else</div>
-<label>How Did You Hear About Priority Playlist? <span class="req">*</span></label>
+<label>How Did You Hear About Priority Playlist <span class="req">*</span></label>
 <input type="text" name="How Did You Hear About Priority Playlist" required>
 <label>Anything Else We Should Know?</label>
-<textarea name="Notes"></textarea>
+<textarea name="Notes" rows="4"></textarea>
 <button type="submit" class="btn btn-red">Submit Performance Intake</button>
-<p class="form-note" style="margin-top:16px">Submitting this form starts your registration. Our team reviews every artist and follows up by email with the next steps.</p>
 </form>
 </div></section>
 <footer class="site-footer"><div class="wrap">
