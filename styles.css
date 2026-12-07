@@ -186,3 +186,5 @@ body{padding-bottom:78px}
 
 /* Dark text on the white Strategy container */
 .strategy-dark,.strategy-dark h2,.strategy-dark p{color:#141414}
+
+.editorial img.img-half{width:50%;height:auto;display:block;margin:28px auto}
