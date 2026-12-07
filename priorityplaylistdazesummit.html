@@ -190,5 +190,27 @@ gtag('config', 'G-T893PP3RGW');
   setInterval(poll, 20000);
 })();
 </script>
+<script>
+document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function (form) {
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (response) {
+      if (!response.ok) { throw new Error('send failed'); }
+      return response.json();
+    }).then(function (j) {
+      if (String(j.success) !== 'true') { throw new Error('send failed'); }
+      var next = form.querySelector('input[name="_next"]');
+      if (next && next.value) { window.location.href = next.value; }
+      else { window.location.reload(); }
+    }).catch(function () {
+      form.submit();
+    });
+  });
+});
+</script>
 </body>
 </html>
