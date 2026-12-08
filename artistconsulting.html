@@ -55,7 +55,7 @@ gtag('config', 'G-T893PP3RGW');
 <h1>Artist &amp; Label Inquiry</h1>
 </div></section>
 <section class="section"><div class="wrap">
-<form class="form-box" action="https://formsubmit.co/4f7504b691d62027ee70b66e1d933682" method="POST">
+<form class="form-box" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
 <input type="hidden" name="_subject" value="Form Submission - Artist Consulting Form">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="true">
@@ -193,7 +193,7 @@ gtag('config', 'G-T893PP3RGW');
 })();
 </script>
 <script>
-document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function (form) {
+document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (form) {
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     fetch('https://rocklan-forms.rocklanone.workers.dev/', {
@@ -209,7 +209,7 @@ document.querySelectorAll('form[action*="formsubmit.co"]').forEach(function (for
       if (next && next.value) { window.location.href = next.value; }
       else { window.location.reload(); }
     }).catch(function () {
-      form.submit();
+      alert('Something went wrong sending the form. Please try again, or email us at Info@RockLanOne.com.');
     });
   });
 });
