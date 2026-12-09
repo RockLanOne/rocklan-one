@@ -20,7 +20,6 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
-<script type="text/javascript" language="javascript" src="https://hello.citrus3.com:2020/dist/widgets.js" defer></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -63,7 +62,101 @@ gtag('config', 'G-T893PP3RGW');
 
 <section class="section"><div class="wrap center">
 <h2>RockLan One Radio Schedule</h2>
-<div class="embed-wrap"><script src="https://embed.radio.co/embeds/schedule/esb61b640.js"></script></div>
+    <style>
+  .rl1s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:900px){.rl1s-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.rl1s-grid{grid-template-columns:1fr}}
+  .rl1s-card{background:#130b0e;border:1px solid rgba(255,255,255,.14);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+  .rl1s-card.rl1s-on{border-color:#d21f3c}
+  .rl1s-art{position:relative;aspect-ratio:1/1;overflow:hidden;background:#111}
+  .rl1s-art img{display:block;width:100%;height:100%;object-fit:cover}
+  .rl1s-onair{position:absolute;top:12px;left:12px;display:none;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:#d21f3c;color:#fff;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+  .rl1s-onair .rl1s-dot{width:7px;height:7px;border-radius:50%;background:#fff;animation:rl1spulse 1.2s ease-in-out infinite}
+  @keyframes rl1spulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .rl1s-card.rl1s-on .rl1s-onair{display:inline-flex}
+  .rl1s-body{padding:18px;display:flex;flex-direction:column;flex:1;text-align:left}
+  .rl1s-body h3{margin:0 0 8px;font-size:1.3rem;line-height:1.2}
+  .rl1s-times{margin:0 0 3px;font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#c9bcb4)}
+</style>
+    <div class="rl1s-grid">
+      <article class="rl1s-card" data-rl1-show="Priority Playlist">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-priority-playlist.jpg" alt="Priority Playlist artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>Priority Playlist</h3>
+          <p class="rl1s-times">Weekdays 6-8 AM and 6-8 PM</p>
+          <p class="rl1s-times">Weekends 8-10 AM and 8-10 PM</p>
+        </div>
+      </article>
+      <article class="rl1s-card" data-rl1-show="Hip-Hop Indie Nation">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-hiphop-indie-nation.jpg" alt="Hip-Hop Indie Nation artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>Hip-Hop Indie Nation</h3>
+          <p class="rl1s-times">Weekdays 10 AM-12 PM and 10 PM-12 AM</p>
+          <p class="rl1s-times">Weekends 6-8 AM and 6-8 PM</p>
+        </div>
+      </article>
+      <article class="rl1s-card" data-rl1-show="Worst Behavior Show">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-worst-behavior.jpg" alt="Worst Behavior Show artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>Worst Behavior Show</h3>
+          <p class="rl1s-times">Weekdays 8-10 AM and 8-10 PM</p>
+          <p class="rl1s-times">Weekends 10 AM-12 PM and 10 PM-12 AM</p>
+        </div>
+      </article>
+      <article class="rl1s-card" data-rl1-show="Beats And Lyrics Radio">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-beats-lyrics.jpg" alt="Beats And Lyrics Radio artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>Beats And Lyrics Radio</h3>
+          <p class="rl1s-times">Weekdays 12-2 PM</p>
+          <p class="rl1s-times">Weekends 12-2 AM</p>
+        </div>
+      </article>
+      <article class="rl1s-card" data-rl1-show="The RnB Experience">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-rnb-experience.jpg" alt="The RnB Experience artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>The RnB Experience</h3>
+          <p class="rl1s-times">Weekdays 12-2 AM</p>
+          <p class="rl1s-times">Weekends 12-2 PM</p>
+        </div>
+      </article>
+      <article class="rl1s-card" data-rl1-show="Bad Medicine Show">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-bad-medicine.jpg" alt="Bad Medicine Show artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>Bad Medicine Show</h3>
+          <p class="rl1s-times">Weekdays 4-6 AM and 4-6 PM</p>
+          <p class="rl1s-times">Weekends 2-4 AM and 2-4 PM</p>
+        </div>
+      </article>
+      <article class="rl1s-card" data-rl1-show="Upside Down Show">
+        <div class="rl1s-art">
+          <img src="images/rocklan-one-radio-show-upside-down.jpg" alt="Upside Down Show artwork">
+          <span class="rl1s-onair"><span class="rl1s-dot"></span>On Air Now</span>
+        </div>
+        <div class="rl1s-body">
+          <h3>Upside Down Show</h3>
+          <p class="rl1s-times">Weekdays 2-4 AM and 2-4 PM</p>
+          <p class="rl1s-times">Weekends 4-6 AM and 4-6 PM</p>
+        </div>
+      </article>
+    </div>
 <h2>RockLan One Radio Schedule</h2>
 <img src="images/rl1radioschedule-RockLan-One-Radio-Logo.jpg" alt="Logo for RockLan One Radio featuring bold white and red text on a black background, including a circular emblem with the station's name and slogan.">
 </div></section>

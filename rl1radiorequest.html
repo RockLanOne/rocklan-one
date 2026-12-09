@@ -20,7 +20,6 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
-<script type="text/javascript" language="javascript" src="https://hello.citrus3.com:2020/dist/widgets.js" defer></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -29,6 +28,17 @@ gtag('js', new Date());
 gtag('config', 'G-T893PP3RGW');
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com"}</script>
+<style>
+  .historybox{background:var(--near-black);border:1px solid var(--border);padding:26px;text-align:left}
+  .rrow{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--border)}
+  .rrow:last-child{border-bottom:none}
+  .rrow img{width:44px;height:44px;border-radius:6px;object-fit:cover;flex:none;background:#1a1a1e}
+  .rrow .rt{font-weight:600;line-height:1.25;color:var(--off-white)}
+  .rrow .ra{color:var(--grey);font-size:.9rem}
+  .rrow .rtime{margin-left:auto;color:var(--grey);font-size:.82rem;white-space:nowrap}
+  .rempty{color:var(--grey)}
+  #songRequestForm{text-align:left;margin-bottom:34px}
+</style>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -51,10 +61,106 @@ gtag('config', 'G-T893PP3RGW');
 <h1>Request Music Now</h1>
 </div></section>
 <section class="section"><div class="wrap center">
-<div class="embed-wrap"><script src="https://embed.radio.co/request/w9fe125d.js"></script></div>
+<form class="form-box" id="songRequestForm" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
+<input type="hidden" name="_subject" value="Song Request">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+<input type="hidden" name="_next" value="https://www.rocklanone.com/rl1radiorequest">
+<input type="text" name="_honey" style="display:none">
+<div class="section-head">RockLan One Radio - Song Request</div>
+<label for="f-Your Name">Your Name <span class="req">*</span></label><input type="text" id="f-Your Name" name="Your Name" required>
+<label for="f-Your Email">Your Email <span class="req">*</span></label><input type="email" id="f-Your Email" name="Your Email" required>
+<label for="f-Song Title">Song Title <span class="req">*</span></label><input type="text" id="f-Song Title" name="Song Title" required>
+<label for="f-Artist Name">Artist Name <span class="req">*</span></label><input type="text" id="f-Artist Name" name="Artist Name" required>
+<label for="f-Dedication or Shoutout">Dedication or Shoutout</label><textarea id="f-Dedication or Shoutout" name="Dedication or Shoutout"></textarea>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
+<button type="submit" class="btn btn-red">Submit</button>
+</form>
 <h2>Last 20 Songs Played</h2>
-<div class="embed-wrap"><script src="https://embed.radio.co/embed/sb1dbca814/history.js?l=20"></script></div>
+<div class="historybox"><div id="rl1-recent"><p class="rempty">The last songs on the station will appear here as they play.</p></div></div>
 </div></section>
+<script>
+(function(){
+  /* Last songs played: a native list fed by the Radio.co public
+     history feed, the same endpoint and rendering approach as the
+     Last 10 Songs Played list on RL1Radio.com, widened to 20 entries
+     to match the "Last 20 Songs Played" heading it sits under. */
+  var HISTORY_URL = "https://public.radio.co/stations/sb1dbca814/history";
+  var recentEl = document.getElementById('rl1-recent');
+  var FALLBACK = "images/rocklan-one-radio-og-image.jpg";
+  function esc(s){ return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function fmtTime(iso){ if (!iso) return ""; var d = new Date(iso); if (isNaN(d.getTime())) return ""; return d.toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'}); }
+  function splitTitle(full){
+    var title = full || "", artist = "";
+    if (title.indexOf(" - ") > 0) { var parts = title.split(" - "); artist = parts.shift(); title = parts.join(" - "); }
+    return { title: title, artist: artist };
+  }
+  function render(tracks){
+    if (!recentEl) return;
+    if (!tracks.length) { recentEl.innerHTML = '<p class="rempty">The last songs on the station will appear here as they play.</p>'; return; }
+    var html = "";
+    tracks.slice(0, 20).forEach(function(t){
+      var st = splitTitle(t.title);
+      html += '<div class="rrow"><img src="' + esc(t.artwork_url || FALLBACK) + '" alt="' + esc(t.title) + ' cover art">'
+        + '<div><div class="rt">' + esc(st.title) + '</div><div class="ra">' + esc(st.artist) + '</div></div>'
+        + '<div class="rtime">' + esc(fmtTime(t.start_time)) + '</div></div>';
+    });
+    recentEl.innerHTML = html;
+  }
+  function poll(){
+    fetch(HISTORY_URL, {cache: "no-store"})
+      .then(function(r){ return r.json(); })
+      .then(function(data){ if (data && Array.isArray(data.tracks)) render(data.tracks); })
+      .catch(function(){});
+  }
+  if (recentEl) { poll(); setInterval(poll, 30000); }
+
+  /* Song request form: posts to the RockLan One forms Worker with the
+     same honeypot and success behavior as the other flagship forms.
+     The subject line is built from the song title and artist name at
+     submit time. */
+  var form = document.getElementById('songRequestForm');
+  if (form) {
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var title = form.querySelector('[name="Song Title"]').value.trim();
+      var artist = form.querySelector('[name="Artist Name"]').value.trim();
+      form.querySelector('input[name="_subject"]').value = 'Song Request: ' + title + ' by ' + artist;
+      fetch('https://rocklan-forms.rocklanone.workers.dev/', {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function (response) {
+        if (!response.ok) { throw new Error('send failed'); }
+        return response.json();
+      }).then(function (j) {
+        if (String(j.success) !== 'true') { throw new Error('send failed'); }
+        var next = form.querySelector('input[name="_next"]');
+        if (next && next.value) { window.location.href = next.value; }
+        else { window.location.reload(); }
+      }).catch(function () {
+        alert('Something went wrong sending the form. Please try again, or email us at Info@RockLanOne.com.');
+      });
+    });
+  }
+
+  /* Turnstile: the widget div lives in the form and api.js is loaded
+     dynamically here, never as a static script tag, so this page stays
+     eligible for the seamless page swap that keeps the player playing. */
+  var tsDiv = document.querySelector('.cf-turnstile');
+  if (tsDiv) {
+    if (window.turnstile) {
+      try { window.turnstile.render(tsDiv, { sitekey: tsDiv.getAttribute('data-sitekey') }); } catch (e) {}
+    } else if (!document.querySelector('script[src*="challenges.cloudflare.com"]')) {
+      var ts = document.createElement('script');
+      ts.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+      ts.async = true;
+      ts.defer = true;
+      document.head.appendChild(ts);
+    }
+  }
+})();
+</script>
 <section class="section"><div class="wrap">
 <div class="grid grid-3">
 <div class="card"><img src="images/rl1radiorequest-a-boogie-down-for-real-copy.jpg" alt="Rockland One Radio promotional graphic for “A Boogie wit da Hoodie – Down for Real,” featuring purple dog artwork and audio player controls."></div>
