@@ -62,7 +62,7 @@ gtag('config', 'G-T893PP3RGW');
 </div></section>
 <section class="section"><div class="wrap center">
 <form class="form-box" id="songRequestForm" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
-<input type="hidden" name="_subject" value="Song Request">
+<input type="hidden" name="_subject" value="RockLan One: Song Request">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="true">
 <input type="hidden" name="_next" value="https://www.rocklanone.com/rl1radiorequest">
@@ -125,7 +125,7 @@ gtag('config', 'G-T893PP3RGW');
       event.preventDefault();
       var title = form.querySelector('[name="Song Title"]').value.trim();
       var artist = form.querySelector('[name="Artist Name"]').value.trim();
-      form.querySelector('input[name="_subject"]').value = 'Song Request: ' + title + ' by ' + artist;
+      form.querySelector('input[name="_subject"]').value = 'RockLan One: Song Request: ' + title + ' by ' + artist;
       fetch('https://rocklan-forms.rocklanone.workers.dev/', {
         method: 'POST',
         body: new FormData(form),
