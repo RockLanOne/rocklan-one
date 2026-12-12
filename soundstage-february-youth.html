@@ -64,20 +64,42 @@ gtag('config', 'G-T893PP3RGW');
 <form class="form-box" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
 <input type="hidden" name="_subject" value="RockLan One: Form Submission - Priority Playlist Performance Intake">
 <input type="hidden" name="_template" value="table">
+<input type="hidden" name="_cc" value="info@musicbusinesskids.org">
 <input type="hidden" name="_captcha" value="true">
 <input type="hidden" name="_next" value="https://www.rocklanone.com/soundstage-february-youth">
 <input type="text" name="_honey" style="display:none">
 <div class="section-head">Artist Information</div>
+<label>Name <span class="req">*</span></label>
+<input type="text" name="Name" required>
+<label>Are You <span class="req">*</span></label>
+<div class="options">
+<label><input type="radio" name="Are You" value="Artist" required> Artist</label>
+<label><input type="radio" name="Are You" value="Producer"> Producer</label>
+<label><input type="radio" name="Are You" value="Music Business"> Music Business</label>
+<label><input type="radio" name="Are You" value="A&amp;R"> A&amp;R</label>
+<label><input type="radio" name="Are You" value="Team Member"> Team Member</label>
+</div>
 <label>Artist Name <span class="req">*</span></label>
 <input type="text" name="Artist Name" required>
 <label>Instagram <span class="req">*</span></label>
 <input type="text" name="Instagram" required>
-<label>Email <span class="req">*</span></label>
+<label>Email Address <span class="req">*</span></label>
 <input type="email" name="Email" required>
-<label>Phone <span class="req">*</span></label>
+<label>Phone Number <span class="req">*</span></label>
 <input type="tel" name="Phone" required>
 <label>Location (City / State) <span class="req">*</span></label>
 <input type="text" name="Location" required>
+<label>High School <span class="req">*</span></label>
+<input type="text" name="High School" required>
+<label>Age <span class="req">*</span></label>
+<input type="number" name="Age" required>
+<label>Grade Level <span class="req">*</span></label>
+<div class="options">
+<label><input type="radio" name="Grade Level" value="Freshman" required> Freshman</label>
+<label><input type="radio" name="Grade Level" value="Sophomore"> Sophomore</label>
+<label><input type="radio" name="Grade Level" value="Junior"> Junior</label>
+<label><input type="radio" name="Grade Level" value="Senior"> Senior</label>
+</div>
 <label>Music Genre <span class="req">*</span></label>
 <select name="Music Genre" required>
 <option value="">Select a genre</option>
@@ -87,18 +109,22 @@ gtag('config', 'G-T893PP3RGW');
 <option>Alternative</option>
 </select>
 <label>Link To Your Music (For Review)</label>
-<input type="url" name="Music Link">
-<label>Website</label>
-<input type="url" name="Website">
-<div class="section-head">Performance Details</div>
-<label>Event Interest <span class="req">*</span></label>
+<input type="url" name="Music Link" placeholder="https://">
+<label>How Did You Hear About The Priority Playlist? <span class="req">*</span></label>
+<input type="text" name="How Did You Hear About The Priority Playlist" required>
+<label>What Are You Mainly Interested In? <span class="req">*</span></label>
 <div class="options">
-<label><input type="radio" name="Event Interest" value="Priority Playlist SoundStage, February 20, 2027 (Youth Edition), Atlanta" required checked> Priority Playlist SoundStage, February 20, 2027 (Youth Edition), Atlanta</label>
+<label><input type="radio" name="Main Interest" value="Performing" required> Performing</label>
+<label><input type="radio" name="Main Interest" value="Producer"> Producer</label>
+<label><input type="radio" name="Main Interest" value="Business"> Business</label>
+<label><input type="radio" name="Main Interest" value="Being A Part Of The Team"> Being A Part Of The Team</label>
 </div>
-
+<div class="section-head">Performance Details</div>
+<label>Event You Are Registering For <span class="req">*</span></label>
+<div class="options">
+<label><input type="radio" name="Event Interest" value="Priority Playlist SoundStage, February 20, 2027 (Youth Edition), Atlanta" required checked> February 20, 2027, Atlanta (Youth Edition)<br>Priority Playlist SoundStage, ages 14 to 18 only</label>
+</div>
 <div class="section-head">Anything Else</div>
-<label>How Did You Hear About Priority Playlist <span class="req">*</span></label>
-<input type="text" name="How Did You Hear About Priority Playlist" required>
 <label>Anything Else We Should Know?</label>
 <textarea name="Notes" rows="4"></textarea>
 <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
