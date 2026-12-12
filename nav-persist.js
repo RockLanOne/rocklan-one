@@ -164,6 +164,7 @@
         if (hasExternalEmbeds(doc)) { fail(); return; }
         syncHead(doc);
         swapBody(doc);
+        if (window.rl1RefreshShow) { try { window.rl1RefreshShow(); } catch (e) {} }
         if (push) history.pushState({ rl1: true }, '', finalUrl);
         window.scrollTo(0, restoreScroll ? (scrollPos[finalUrl] || 0) : 0);
         if (window.gtag) {
