@@ -277,28 +277,28 @@ gtag('config', 'G-T893PP3RGW');
      carry the same hours. */
   var SHOWS = [
     { name: "Priority Playlist", art: "images/rocklan-one-radio-show-priority-playlist.jpg",
-      timesWd: "Weekdays 8-10 AM and 8-10 PM", timesWe: "Weekends 8-10 AM and 8-10 PM",
+      timesWd: "Daily 8-10 AM and 8-10 PM", timesWe: "Daily 8-10 AM and 8-10 PM",
       blocks: [ {d:"wd",s:8,e:10}, {d:"wd",s:20,e:22}, {d:"we",s:8,e:10}, {d:"we",s:20,e:22} ] },
     { name: "Hip-Hop Indie Nation", art: "images/rocklan-one-radio-show-hiphop-indie-nation.jpg",
-      timesWd: "Weekdays 10 AM-12 PM", timesWe: "Weekends 10 AM-12 PM",
+      timesWd: "Daily 10 AM-12 PM", timesWe: "Daily 10 AM-12 PM",
       blocks: [ {d:"wd",s:10,e:12}, {d:"we",s:10,e:12} ] },
     { name: "Worst Behavior Show", art: "images/rocklan-one-radio-show-worst-behavior.jpg",
-      timesWd: "Weekdays 6-8 AM and 6-8 PM", timesWe: "Weekends 6-8 AM and 6-8 PM",
+      timesWd: "Daily 6-8 AM and 6-8 PM", timesWe: "Daily 6-8 AM and 6-8 PM",
       blocks: [ {d:"wd",s:6,e:8}, {d:"wd",s:18,e:20}, {d:"we",s:6,e:8}, {d:"we",s:18,e:20} ] },
     { name: "Beats And Lyrics Radio", art: "images/rocklan-one-radio-show-beats-lyrics.jpg",
-      timesWd: "Weekdays 12-2 PM", timesWe: "Weekends 12-2 PM",
+      timesWd: "Daily 12-2 PM", timesWe: "Daily 12-2 PM",
       blocks: [ {d:"wd",s:12,e:14}, {d:"we",s:12,e:14} ] },
     { name: "The RnB Experience", art: "images/rocklan-one-radio-show-rnb-experience.jpg",
-      timesWd: "Weekdays 12-2 AM and 2-4 PM", timesWe: "Weekends 12-2 AM and 2-4 PM",
+      timesWd: "Daily 12-2 AM and 2-4 PM", timesWe: "Daily 12-2 AM and 2-4 PM",
       blocks: [ {d:"wd",s:0,e:2}, {d:"wd",s:14,e:16}, {d:"we",s:0,e:2}, {d:"we",s:14,e:16} ] },
     { name: "Bad Medicine Show", art: "images/rocklan-one-radio-show-bad-medicine.jpg",
-      timesWd: "Weekdays 4-6 AM and 4-6 PM", timesWe: "Weekends 4-6 AM and 4-6 PM",
+      timesWd: "Daily 4-6 AM and 4-6 PM", timesWe: "Daily 4-6 AM and 4-6 PM",
       blocks: [ {d:"wd",s:4,e:6}, {d:"wd",s:16,e:18}, {d:"we",s:4,e:6}, {d:"we",s:16,e:18} ] },
     { name: "Upside Down Show", art: "images/rocklan-one-radio-show-upside-down.jpg",
-      timesWd: "Weekdays 2-4 AM", timesWe: "Weekends 2-4 AM",
+      timesWd: "Daily 2-4 AM", timesWe: "Daily 2-4 AM",
       blocks: [ {d:"wd",s:2,e:4}, {d:"we",s:2,e:4} ] },
     { name: "New Rhyme Cinema", art: "images/rocklan-one-radio-show-new-rhyme-cinema.jpg",
-      timesWd: "Weekdays 10 PM-12 AM", timesWe: "Weekends 10 PM-12 AM",
+      timesWd: "Daily 10 PM-12 AM", timesWe: "Daily 10 PM-12 AM",
       blocks: [ {d:"wd",s:22,e:24}, {d:"we",s:22,e:24} ] }
   ];
   function etParts(date){
@@ -336,7 +336,7 @@ gtag('config', 'G-T893PP3RGW');
     img.loading = "lazy";
     var text = document.createElement('span');
     var nm = document.createElement('p'); nm.className = 'nm'; nm.textContent = st.name;
-    var tm = document.createElement('p'); tm.className = 'tm'; tm.textContent = st.timesWd + " · " + st.timesWe;
+    var tm = document.createElement('p'); tm.className = 'tm'; tm.textContent = st.timesWd;
     text.appendChild(nm);
     text.appendChild(tm);
     var state = document.createElement('span'); state.className = 'st';
