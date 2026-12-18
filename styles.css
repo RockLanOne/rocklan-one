@@ -175,3 +175,11 @@ a{color:inherit}
 .strategy-dark,.strategy-dark h2,.strategy-dark p{color:#141414}
 
 .editorial img.img-half{width:50%;height:auto;display:block;margin:28px auto}
+
+/* Mobile menu button (Powered By pattern) */
+.menu-btn{display:none}
+@media(max-width:760px){
+.menu-btn{display:block;background:none;border:1px solid var(--off-white);color:var(--off-white);border-radius:3px;padding:10px 13px;font:inherit;cursor:pointer;margin-left:auto}
+.site-header .main-nav{display:none}
+.site-header .main-nav.open{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:20px;position:absolute;top:100%;left:0;right:0;background:var(--black);border-bottom:1px solid var(--border);padding:24px;margin-left:0;z-index:49}
+}

@@ -31,7 +31,8 @@ gtag('config', 'G-T893PP3RGW');
 <body>
 <header class="site-header"><div class="wrap">
 <a class="brand" href="./"><img src="images/jointheteam-01-rocklan-one-logo-dark.jpg" alt="RockLan One Marketing Agency logo" width="1500" height="1500"></a>
-<nav class="main-nav">
+<button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav class="main-nav" id="main-nav">
 <a href="./">Home</a>
 <a href="events">Events</a>
 <a href="rl1radio">Radio</a>
@@ -398,5 +399,8 @@ gtag('config', 'G-T893PP3RGW');
 })();
 </script>
 <script src="nav-persist.js"></script>
+<script>
+(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
+</script>
 </body>
 </html>
