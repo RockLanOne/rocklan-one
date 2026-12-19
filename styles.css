@@ -180,9 +180,8 @@ a{color:inherit}
 /* Mobile menu button (Powered By pattern) */
 .menu-btn{display:none}
 @media(max-width:760px){
-.site-header .wrap{flex-wrap:wrap}
-.brand{flex:0 0 100%}
-.brand img{width:75vw;max-width:75vw;height:auto}
+.site-header .wrap{flex-wrap:nowrap}
+.brand img{width:50vw;max-width:50vw;height:auto}
 .site-footer .footer-logo{width:75vw;max-width:75vw}
 .menu-btn{display:block;background:none;border:1px solid var(--off-white);color:var(--off-white);border-radius:3px;padding:10px 13px;font:inherit;cursor:pointer;margin-left:auto}
 .site-header .main-nav{display:none}
