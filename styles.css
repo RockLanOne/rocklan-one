@@ -190,7 +190,7 @@ a{color:inherit}
 }
 
 /* RockLan One All Access Pass section (staged Dec 21, 2026) */
-.aa-section{padding:64px 0;background:transparent}
+.aa-section{padding:64px 0;background:#1c1c1e;border-top:1px solid #3a3a3c;border-bottom:1px solid #3a3a3c}
 .aa-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
 .aa-kicker{display:block;color:#c8102e;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;font-weight:700;margin-bottom:14px}
 .aa-head{margin:0 0 16px}
