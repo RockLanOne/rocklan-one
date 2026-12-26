@@ -194,7 +194,31 @@ gtag('config', 'G-T893PP3RGW');
     </div>
   </section>
 
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script>
+document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (form) {
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (response) {
+      if (!response.ok) { throw new Error('send failed'); }
+      return response.json();
+    }).then(function (j) {
+      if (String(j.success) !== 'true') { throw new Error('send failed'); }
+      var msg = document.createElement('div');
+      msg.className = 'form-success';
+      msg.innerHTML = '<p>Thank you. Your submission has been received. A member of the RockLan One team will review it and follow up by email.</p>';
+      form.replaceWith(msg);
+      msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function () {
+      alert('Something went wrong sending the form. Please try again, or email us at Info@RockLanOne.com.');
+    });
+  });
+});
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 </main>
 
