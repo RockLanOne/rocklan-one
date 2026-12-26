@@ -47,6 +47,24 @@ gtag('config', 'G-T893PP3RGW');
 .aa-lede{color:var(--ink-soft);max-width:560px;line-height:1.65}
 .aa-ctas{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:26px}
 .aa-gbtn{display:inline-flex;align-items:center;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:.95rem;padding:15px 24px;border-radius:4px;min-height:59px;box-sizing:border-box}
+/* Round 3 (Rock, December 26, 2026): the first section (the hero)
+   gets padding at the bottom, matching its top padding. */
+.hero{padding-bottom:clamp(36px,4.5vw,56px)}
+/* Round 3 added item (Rock, December 26, 2026): the first section
+   runs on black like the header and footer. Its text takes the
+   site's dark section treatment: the headline white, the copy in
+   the light gray the black sections use, the red statement line in
+   the brighter red the page banners use on black, and the buttons
+   in the dark band treatment, a light primary and an outlined
+   secondary, so nothing dark sits on the black. */
+.hero{background:#000}
+.hero .eyebrow{color:#ff3b57}
+.hero h1{color:#fff}
+.hero .lead{color:#c9c9cd}
+.hero .btn-dark{background:#fff;border-color:#fff;color:var(--ink)}
+.hero .btn-dark:hover{background:var(--red);border-color:var(--red);color:#fff}
+.hero .btn-ghost{background:transparent;border-color:#fff;color:#fff}
+.hero .btn-ghost:hover{background:#fff;border-color:#fff;color:#000}
 </style>
 </head>
 <body>
