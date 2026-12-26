@@ -11,7 +11,6 @@
 <meta property="og:site_name" content="RockLan One Marketing Agency">
 <meta property="og:title" content="RockLan One Concert Series - Austin Texas - March 2027 - Artist Registration, RockLan One Marketing Agency - www.RockLanOne.com">
 <meta property="og:description" content="RockLan One Concert Series - Austin Texas - March 2027 - Artist Registration">
-<meta property="og:url" content="https://www.rocklanone.com/austintexas2027">
 <meta property="og:image" content="https://www.rocklanone.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="560">
@@ -20,9 +19,9 @@
 <meta name="twitter:title" content="RockLan One Concert Series - Austin Texas - March 2027 - Artist Registration, RockLan One Marketing Agency - www.RockLanOne.com">
 <meta name="twitter:description" content="RockLan One Concert Series - Austin Texas - March 2027 - Artist Registration">
 <meta name="twitter:image" content="https://www.rocklanone.com/og-image.jpg">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="revamp.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -31,54 +30,64 @@ gtag('js', new Date());
 gtag('config', 'G-T893PP3RGW');
 </script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "RockLan One Concert Series - Austin Texas - March 2027",
-  "startDate": "2027-03-17",
-  "endDate": "2027-03-20",
-  "location": {
-    "@type": "Place",
-    "name": "Austin, Texas",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Austin",
-      "addressRegion": "TX"
-    }
-  },
-  "organizer": {
-    "@type": "Organization",
-    "name": "RockLan One Marketing Agency",
-    "url": "https://www.rocklanone.com/"
-  },
-  "url": "https://www.rocklanone.com/austintexas2027"
-}
+{"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com/","email":"Info@RockLanOne.com","telephone":"(404) 867-3133","slogan":"The Foundation Of The New Industry","sameAs":["https://www.instagram.com/rocklanone"]}
 </script>
+<style>
+/* Concert Series poster: same fixed flyer treatment as the SoundStage
+   stop pages (.show-art), the picture itself at natural proportions. */
+.poster-art{max-width:554px;margin:0 auto;width:100%}
+.poster-art img{width:100%;height:auto;display:block}
+</style>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
-<button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav">
-<a href="./">Home</a>
-<a href="events">Events</a>
-<a href="rl1radio">Radio</a>
-<a href="rocklan-one-magazine">Magazine</a>
-<a href="services">Services</a>
-<a href="marketing">About Us</a>
-<a href="contact-us">Contact Us</a>
-</nav>
-</div></header>
-<div class="marquee-band"><span>ROCKLAN ONE CONCERT SERIES - AUSTIN TEXAS - MARCH 2027</span></div><section class="hero"><div class="wrap">
-<div class="kicker">RockLan One Concert Series - Austin Texas - March 2027</div>
-<h1>RockLan One Concert Series</h1>
-<p class="lede">Austin Texas - March 2027</p>
-</div></section>
-<section class="section"><div class="wrap">
-<div class="split"><div class="flyer"><img src="images/rocklanone-austin-texas-03.jpg" alt="Rocklan One Concert Series poster featuring a neon Austin, Texas sign, March 2027 event date, and performer registration website." width="1086" height="1448" loading="lazy" decoding="async"></div>
-<div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="home.html"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+  </div>
+  <div class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel-head">
+      <span class="nav-panel-title">Menu</span>
+      <button class="nav-panel-close" type="button" id="nav-close">Close</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="home.html"><span class="num">01</span>Home</a></li>
+        <li><a href="company.html"><span class="num">02</span>Company</a></li>
+        <li><a href="services.html"><span class="num">03</span>Services</a></li>
+        <li><a href="for-artists.html"><span class="num">04</span>For Artists</a></li>
+        <li><a href="businesses.html"><span class="num">05</span>For Businesses</a></li>
+        <li><a href="events.html"><span class="num">06</span>Events</a></li>
+        <li><a href="rl1radio.html"><span class="num">07</span>Radio</a></li>
+        <li><a href="rocklan-one-magazine.html"><span class="num">08</span>Magazine</a></li>
+        <li><a href="musicdistribution.html"><span class="num">09</span>Music Distribution</a></li>
+        <li><a href="all-access.html"><span class="num">10</span>Member Access</a></li>
+        <li><a href="contact-us.html"><span class="num">11</span>Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner">
+    <div class="wrap">
+      <p class="eyebrow">RockLan One Concert Series - Austin Texas - March 2027</p>
+      <h1>RockLan One Concert Series</h1>
+      <p class="lead">Austin Texas - March 2027</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Artist Registration</p>
+        <h2>RockLan One Concert Series - Austin Texas - Artist Registration</h2>
+      </div>
+      <div class="split">
+<div class="poster-art"><img src="images/rocklanone-austin-texas-03.jpg" alt="RockLan One Concert Series poster featuring a neon Austin, Texas sign, March 2027 event date, and performer registration website" width="1086" height="1448" loading="lazy" decoding="async"></div>
 <form class="form-box" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
-<input type="hidden" name="_subject" value="Form Submission - RockLan One Austin Texas 2027">
+<input type="hidden" name="_subject" value="RockLan One: Form Submission - Austin Texas 2027">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="true">
 <input type="hidden" name="_next" value="https://www.rocklanone.com/austintexas2027">
@@ -127,15 +136,76 @@ gtag('config', 'G-T893PP3RGW');
 <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
 <button type="submit" class="btn btn-red">Submit</button>
 </form>
-</div></div>
-</div></section>
-<footer class="site-footer"><div class="wrap">
-<img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
-<div class="name">RockLan One Marketing Agency</div>
-<div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
-<div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
-<div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
-</div></footer>
+      </div>
+    </div>
+  </section>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (form) {
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (response) {
+      if (!response.ok) { throw new Error('send failed'); }
+      return response.json();
+    }).then(function (j) {
+      if (String(j.success) !== 'true') { throw new Error('send failed'); }
+      var next = form.querySelector('input[name="_next"]');
+      if (next && next.value) { window.location.href = next.value; }
+      else { window.location.reload(); }
+    }).catch(function () {
+      alert('Something went wrong sending the form. Please try again, or email us at Info@RockLanOne.com.');
+    });
+  });
+});
+</script>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
+    <div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
+    <div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
+    <div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var panel = document.getElementById('nav-panel');
+  var openBtn = document.getElementById('menu-btn');
+  var closeBtn = document.getElementById('nav-close');
+  function isOpen() { return panel.classList.contains('open'); }
+  function openNav() {
+    panel.classList.add('open');
+    panel.setAttribute('aria-hidden', 'false');
+    openBtn.setAttribute('aria-expanded', 'true');
+  }
+  function closeNav(returnFocus) {
+    panel.classList.remove('open');
+    panel.setAttribute('aria-hidden', 'true');
+    openBtn.setAttribute('aria-expanded', 'false');
+    if (returnFocus) { openBtn.focus(); }
+  }
+  openBtn.addEventListener('click', function () {
+    if (isOpen()) { closeNav(false); } else { openNav(); }
+  });
+  closeBtn.addEventListener('click', function () { closeNav(true); });
+  panel.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { closeNav(false); }
+  });
+  document.addEventListener('click', function (e) {
+    if (isOpen() && !panel.contains(e.target) && !openBtn.contains(e.target)) { closeNav(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { closeNav(true); }
+  });
+})();
+</script>
+
 <!-- RL1 persistent player -->
 <style>
   body{padding-bottom:106px}
@@ -182,10 +252,11 @@ gtag('config', 'G-T893PP3RGW');
   .rl1p-vol-x{display:none}
   #rl1-mini.rl1-muted .rl1p-vol-x{display:block}
   #rl1-mini.rl1-muted .rl1p-vol-waves{display:none}
-  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:#d21f3c;color:#fff;border:none;border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:rgba(8,8,10,.97);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
   #rl1-mini.rl1-hidden{background:transparent;border-top:none}
   #rl1-mini.rl1-hidden .rl1p-bar,#rl1-mini.rl1-hidden .rl1p-pop{display:none}
   #rl1-mini.rl1-hidden #rl1-mini-tab{display:inline-flex;align-items:center;gap:7px}
+  #rl1-mini-tab .rl1p-live-dot{width:8px;height:8px;border-radius:50%;background:#d21f3c;animation:rl1pulse 1.2s ease-in-out infinite;flex:none}
   @media (max-width:640px){
     .rl1p-btn .lbl{display:none}
     .rl1p-btn{padding:8px 10px}
@@ -217,7 +288,7 @@ gtag('config', 'G-T893PP3RGW');
       <input type="range" id="rl1-vol-slider" min="0" max="100" step="1" value="100" aria-label="Volume level">
     </div>
   </div>
-  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player">&#9654; RL1 Radio</button>
+  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player"><span class="rl1p-live-dot" aria-hidden="true"></span>LISTEN LIVE - RL1 RADIO</button>
   <audio id="rl1-mini-audio" preload="none"></audio>
 </div>
 <script>
@@ -440,32 +511,6 @@ gtag('config', 'G-T893PP3RGW');
   updateVolUi();
 })();
 </script>
-<script>
-document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (form) {
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
-    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
-    }).then(function (response) {
-      if (!response.ok) { throw new Error('send failed'); }
-      return response.json();
-    }).then(function (j) {
-      if (String(j.success) !== 'true') { throw new Error('send failed'); }
-      var next = form.querySelector('input[name="_next"]');
-      if (next && next.value) { window.location.href = next.value; }
-      else { window.location.reload(); }
-    }).catch(function () {
-      alert('Something went wrong sending the form. Please try again, or email us at Info@RockLanOne.com.');
-    });
-  });
-});
-</script>
 <script src="nav-persist.js"></script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script>
-(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
-</script>
 </body>
 </html>

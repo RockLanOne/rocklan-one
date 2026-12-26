@@ -3,26 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Events | Discover &amp; Attend Events Today, RockLan One Marketing Agency - www.RockLanOne.com</title>
-<meta name="description" content="Explore upcoming concerts, networking events, and series by RockLan One Agency, showcasing opportunities for artists and enthusiasts in the entertainment industry.">
+<title>Events | RockLan One Marketing Agency</title>
+<meta name="description" content="RockLan One live events: concerts, artist showcases, festivals, and industry mixers, including the Priority Playlist SoundStage 2027 season and the next show on January 21, 2027 in Atlanta.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.rocklanone.com/events">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RockLan One Marketing Agency">
-<meta property="og:title" content="Events | Discover &amp; Attend Events Today, RockLan One Marketing Agency - www.RockLanOne.com">
-<meta property="og:description" content="Explore upcoming concerts, networking events, and series by RockLan One Agency, showcasing opportunities for artists and enthusiasts in the entertainment industry.">
-<meta property="og:url" content="https://www.rocklanone.com/events">
+<meta property="og:title" content="Events | RockLan One Marketing Agency">
+<meta property="og:description" content="RockLan One live events: concerts, artist showcases, festivals, and industry mixers, including the Priority Playlist SoundStage 2027 season and the next show on January 21, 2027 in Atlanta.">
 <meta property="og:image" content="https://www.rocklanone.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="560">
 <meta property="og:image:type" content="image/jpeg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Events | Discover &amp; Attend Events Today, RockLan One Marketing Agency - www.RockLanOne.com">
-<meta name="twitter:description" content="Explore upcoming concerts, networking events, and series by RockLan One Agency, showcasing opportunities for artists and enthusiasts in the entertainment industry.">
+<meta name="twitter:title" content="Events | RockLan One Marketing Agency">
+<meta name="twitter:description" content="RockLan One live events: concerts, artist showcases, festivals, and industry mixers, including the Priority Playlist SoundStage 2027 season and the next show on January 21, 2027 in Atlanta.">
 <meta name="twitter:image" content="https://www.rocklanone.com/og-image.jpg">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="revamp.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -30,109 +29,257 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-T893PP3RGW');
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com/","email":"Info@RockLanOne.com","telephone":"(404) 867-3133","slogan":"The Foundation Of The New Industry","sameAs":["https://www.instagram.com/rocklanone"]}
+</script>
+<style>
+.card img{width:100%;height:auto;display:block;margin-bottom:18px;}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;}
+@media (max-width:900px){.steps{grid-template-columns:1fr;}}
+.steps li{border:1px solid var(--line);background:#fff;padding:24px 22px;}
+.steps .step-num{font-family:'Montserrat',Arial,sans-serif;font-size:30px;font-weight:800;color:var(--red);line-height:1.1;margin-bottom:10px;}
+</style>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
-<button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav">
-<a href="./">Home</a>
-<a href="events">Events</a>
-<a href="rl1radio">Radio</a>
-<a href="rocklan-one-magazine">Magazine</a>
-<a href="services">Services</a>
-<a href="marketing">About Us</a>
-<a href="contact-us">Contact Us</a>
-</nav>
-</div></header>
-<img class="page-banner" src="images/events-00-events.webp" alt="Rockland One Marketing Agency events banner featuring a red-lit concert stage with microphones, speakers, DJ equipment, and road cases." width="1500" height="700" loading="lazy" decoding="async">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="home.html"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+  </div>
+  <div class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel-head">
+      <span class="nav-panel-title">Menu</span>
+      <button class="nav-panel-close" type="button" id="nav-close">Close</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="home.html"><span class="num">01</span>Home</a></li>
+        <li><a href="company.html"><span class="num">02</span>Company</a></li>
+        <li><a href="services.html"><span class="num">03</span>Services</a></li>
+        <li><a href="for-artists.html"><span class="num">04</span>For Artists</a></li>
+        <li><a href="businesses.html"><span class="num">05</span>For Businesses</a></li>
+        <li><a href="events.html"><span class="num">06</span>Events</a></li>
+        <li><a href="rl1radio.html"><span class="num">07</span>Radio</a></li>
+        <li><a href="rocklan-one-magazine.html"><span class="num">08</span>Magazine</a></li>
+        <li><a href="musicdistribution.html"><span class="num">09</span>Music Distribution</a></li>
+        <li><a href="all-access.html"><span class="num">10</span>Member Access</a></li>
+        <li><a href="contact-us.html"><span class="num">11</span>Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="section" style="padding-top:36px">
-<div class="wrap">
-<div class="split">
-<div><img src="images/events-events-02.webp" alt="RockLan One Events promotional poster featuring a singer performing to a concert crowd under red and amber stage lights, with text promoting concerts, showcases, festivals, and industry mixers." width="1500" height="1941" loading="lazy" decoding="async"></div>
-<div>
-<h1>Events</h1>
-<p class="lede" style="margin-top:14px">Experience the energy of RockLan One through live concerts, artist showcases, festivals, and industry mixers. Discover emerging talent, connect with the music community, and be part of the moments that move culture forward. Explore upcoming events, get your tickets, or register to perform.</p>
-<hr class="rule-red">
-<div class="next-show">
-<div class="label">Next Show</div>
-<h2>PRIORITY PLAYLIST SOUNDSTAGE</h2>
-<p>Thursday, January 21, 2027 | Atlanta, GA</p>
-<div class="countdown">
-<div><b id="cd-d">00</b><i>Days</i></div>
-<div><b id="cd-h">00</b><i>Hours</i></div>
-<div><b id="cd-m">00</b><i>Mins</i></div>
-<div><b id="cd-s">00</b><i>Secs</i></div>
-</div>
-<script>
-function pad(n){return String(n).padStart(2,'0');}
-function tick(){
-var diff = new Date('2027-01-21T18:00:00-05:00').getTime() - Date.now();
-if (diff < 0) diff = 0;
-var d = Math.floor(diff/86400000);
-var h = Math.floor(diff%86400000/3600000);
-var m = Math.floor(diff%3600000/60000);
-var s = Math.floor(diff%60000/1000);
-document.getElementById('cd-d').textContent = pad(d);
-document.getElementById('cd-h').textContent = pad(h);
-document.getElementById('cd-m').textContent = pad(m);
-document.getElementById('cd-s').textContent = pad(s);
-}
-tick();
-setInterval(tick, 1000);
-</script>
-</div>
-<hr class="rule-red">
-</div>
-</div>
-</div>
-</section>
-<div class="marquee-band"><span>Upcoming Shows &amp; 2027 Announcements</span></div>
-<section class="section">
-<div class="wrap">
-<h2 style="margin-top:36px">Upcoming Shows &amp; 2027 Announcements</h2>
-<div class="grid grid-3">
-<article class="card"><img src="images/futuristic-femmes-cover-art.webp" alt="Futuristic Femmes, all-female Hip-Hop and R&B showcase, official SXSW 2027 stage, March 17, 2027, Austin, Texas artwork." width="1600" height="2133" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">March 17, 2027</div><h3>Futuristic Femmes</h3><p><a class="btn btn-red" href="futuristicfemmes">Artists Registration</a></p></div></article>
-<article class="card"><img src="images/rocklanone-austin-texas-03.jpg" alt="Rocklan One concert series poster featuring a neon Austin, Texas sign, March 2027 date, and performer registration information." width="1086" height="1448" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">March 2027, Austin Texas</div><h3>RockLan One Concert Series</h3><p><a class="btn btn-red" href="austintexas2027">Artists Registration</a></p></div></article>
-<article class="card"><img src="images/events-new-york-08-copy.webp" alt="Aerial view of a city street with cars and bold promotional text announcing the Rockland One Concert Series returning to New York in April 2027." width="1086" height="1448" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">April 2027, New York</div><h3>RockLan One Concert Series</h3></div></article>
-</div>
-</div>
-</section>
-<section class="section">
-<div class="wrap">
-<h2 class="ss-title">Priority Playlist SoundStage</h2>
-<p>The RockLan One live performance platform for independent Hip-Hop and R&amp;B artists.</p>
-<div class="grid grid-3" style="margin-top:22px">
-<div class="card"><img src="events/priority-playlist-event-january-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, January 2027 artwork" width="800" height="1067" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>January 2027</h3><div class="card-sub">Atlanta</div><a class="btn btn-red" href="soundstage-january-atlanta">Register Now</a></div></div>
-<div class="card"><img src="events/priority-playlist-event-february-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, February 2027 artwork" width="800" height="1067" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>February 2027</h3><div class="card-sub">Atlanta</div><a class="btn btn-red" href="soundstage-february-atlanta">Register Now</a></div></div>
-<div class="card"><img src="events/priority-playlist-event-february-youth-atlanta.webp" alt="Priority Playlist SoundStage Youth Edition, Atlanta, February 20, 2027 artwork" width="1086" height="1448" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>February 20, 2027 (Youth Edition)</h3><div class="card-sub">Atlanta</div><a class="btn btn-red" href="soundstage-february-youth">Register Now</a></div></div>
-<div class="card"><img src="events/priority-playlist-event-march-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, March 2027 artwork" width="800" height="1067" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>March 2027</h3><div class="card-sub">Atlanta</div><a class="btn btn-red" href="soundstage-march-atlanta">Pre-Register Now</a></div></div>
-<div class="card"><img src="events/priority-playlist-event-march-austin-sxsw.webp" alt="Priority Playlist SoundStage, Austin, Texas, March 2027, SXSW Edition artwork" width="800" height="1067" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>March 2027 (SXSW Edition)</h3><div class="card-sub">Austin, Texas</div><a class="btn btn-red" href="soundstage-march-austin">Pre-Register Now</a></div></div>
-<div class="card"><img src="events/priority-playlist-event-may-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, May 2027 artwork" width="800" height="1067" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>May 2027</h3><div class="card-sub">Atlanta</div><a class="btn btn-red" href="soundstage-may-atlanta">Pre-Register Now</a></div></div>
-<div class="card"><img src="events/priority-playlist-event-june-houston.webp" alt="Priority Playlist SoundStage, Houston, Texas, June 2027 artwork" width="800" height="1067" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">Priority Playlist SoundStage</div><h3>June 2027</h3><div class="card-sub">Houston, Texas</div><a class="btn btn-red" href="soundstage-june-houston">Pre-Register Now</a></div></div>
-</div>
-</div>
-</section>
-<section class="section section-white">
-<div class="wrap-wide">
-<div class="grid grid-4">
-<img src="images/events-perform-01.jpg" alt="Graphic with red 01. above bold black text reading READY TO PERFORM?" width="1500" height="584" loading="lazy" decoding="async">
-<img src="images/events-perform-02.jpg" alt="Graphic reading 02. CHOOSE YOUR SHOW in bold red and black text on a white background." width="1500" height="584" loading="lazy" decoding="async">
-<img src="images/events-perform-03.jpg" alt="Graphic reading 03. Review Options Performance in bold black and red text on a white background." width="1500" height="584" loading="lazy" decoding="async">
-<img src="images/events-perform-04.jpg" alt="Graphic reading 04. Complete Your Registration in bold black and red text." width="1500" height="584" loading="lazy" decoding="async">
-</div>
-</div>
-</section>
-<div class="marquee-band"><span>RockLan One Events</span></div>
+
+  <section class="page-banner">
+    <div class="wrap">
+      <p class="eyebrow">RockLan One Marketing Agency</p>
+      <h1>Events</h1>
+      <p class="lead">Experience the energy of RockLan One through live concerts, artist showcases, festivals, and industry mixers. Discover emerging talent, connect with the music community, and be part of the moments that move culture forward. Explore upcoming events, get your tickets, or register to perform.</p>
+    </div>
+  </section>
+
+  <section class="section-cream">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">2027 Announcements</p>
+        <h2>Upcoming Shows &amp; 2027 Announcements</h2>
+      </div>
+      <div class="cards">
+        <div class="card flyer">
+          <img src="images/futuristic-femmes-cover-art.webp" alt="Futuristic Femmes, all-female Hip-Hop and R&amp;B showcase, Official 2027 SXSW Stage, March 18, 2027, Austin, Texas artwork" width="1600" height="2133" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">March 18, 2027</p>
+            <h3>Futuristic Femmes</h3>
+            <p>Official 2027 SXSW Stage, Austin, Texas.</p>
+            <a href="futuristicfemmes.html">Artists Registration</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="images/rocklanone-austin-texas-03.jpg" alt="RockLan One Concert Series poster featuring a neon Austin, Texas sign, March 2027 date, and performer registration information" width="1086" height="1448" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">March 2027, Austin, Texas</p>
+            <h3>RockLan One Concert Series</h3>
+            <p>Austin, Texas.</p>
+            <a href="austintexas2027.html">Artists Registration</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="images/events-new-york-08-copy.webp" alt="Aerial view of a city street with cars and bold promotional text announcing the RockLan One Concert Series returning to New York in April 2027" width="1086" height="1448" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">April 2027, New York</p>
+            <h3>RockLan One Concert Series</h3>
+            <p>New York.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The Live Showcase</p>
+        <h2>Priority Playlist SoundStage</h2>
+        <p>The RockLan One live performance platform for independent Hip-Hop and R&amp;B artists.</p>
+      </div>
+      <div class="cards">
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-january-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, January 2027 artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">January 2027</p>
+            <h3>January 2027</h3>
+            <p>Atlanta</p>
+            <a href="soundstage-january-atlanta.html">Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-february-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, February 2027 artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">February 2027</p>
+            <h3>February 2027</h3>
+            <p>Atlanta</p>
+            <a href="soundstage-february-atlanta.html">Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-february-youth-atlanta.webp" alt="Priority Playlist SoundStage Youth Edition, Atlanta, February 20, 2027 artwork" width="1086" height="1448" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">February 20, 2027 (Youth Edition)</p>
+            <h3>February 20, 2027 (Youth Edition)</h3>
+            <p>Atlanta</p>
+            <a href="soundstage-february-youth.html">Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-march-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, March 2027 artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">March 2027</p>
+            <h3>March 2027</h3>
+            <p>Atlanta</p>
+            <a href="soundstage-march-atlanta.html">Pre-Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-march-austin-sxsw.webp" alt="Priority Playlist SoundStage, Austin, Texas, March 2027, SXSW Edition artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">March 2027 (SXSW Edition)</p>
+            <h3>March 2027 (SXSW Edition)</h3>
+            <p>Austin, Texas</p>
+            <a href="soundstage-march-austin.html">Pre-Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-april-new-york.webp" alt="Priority Playlist SoundStage, New York, April 2027 artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">April 2027</p>
+            <h3>April 2027</h3>
+            <p>New York</p>
+            <a href="soundstage-april-new-york.html">Pre-Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-may-atlanta.webp" alt="Priority Playlist SoundStage, Atlanta, May 2027 artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">May 2027</p>
+            <h3>May 2027</h3>
+            <p>Atlanta</p>
+            <a href="soundstage-may-atlanta.html">Pre-Register Now</a>
+          </div>
+        </div>
+        <div class="card flyer">
+          <img src="events/priority-playlist-event-june-houston.webp" alt="Priority Playlist SoundStage, Houston, Texas, June 2027 artwork" width="800" height="1067" loading="lazy" decoding="async">
+          <div class="flyer-pad">
+            <p class="card-date">June 2027</p>
+            <h3>June 2027</h3>
+            <p>Houston, Texas</p>
+            <a href="soundstage-june-houston.html">Pre-Register Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-cream">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How It Works</p>
+        <h2>Ready To Perform?</h2>
+      </div>
+      <ul class="steps">
+        <li>
+          <p class="step-num">01.</p>
+          <h3>Ready To Perform?</h3>
+        </li>
+        <li>
+          <p class="step-num">02.</p>
+          <h3>Choose Your Show</h3>
+        </li>
+        <li>
+          <p class="step-num">03.</p>
+          <h3>Review Options Performance</h3>
+        </li>
+        <li>
+          <p class="step-num">04.</p>
+          <h3>Complete Your Registration</h3>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta-band section-red">
+    <div class="wrap">
+      <h2>Register To Perform</h2>
+      <p>Pick your show on the Priority Playlist SoundStage hub and submit the Performance Intake form on that show&rsquo;s page.</p>
+      <a class="btn" href="priorityplaylistsoundstage.html">Priority Playlist SoundStage</a>
+    </div>
+  </section>
+
 </main>
-<footer class="site-footer"><div class="wrap">
-<img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
-<div class="name">RockLan One Marketing Agency</div>
-<div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
-<div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
-<div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
+    <div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
+    <div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
+    <div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var panel = document.getElementById('nav-panel');
+  var openBtn = document.getElementById('menu-btn');
+  var closeBtn = document.getElementById('nav-close');
+  function isOpen() { return panel.classList.contains('open'); }
+  function openNav() {
+    panel.classList.add('open');
+    panel.setAttribute('aria-hidden', 'false');
+    openBtn.setAttribute('aria-expanded', 'true');
+  }
+  function closeNav(returnFocus) {
+    panel.classList.remove('open');
+    panel.setAttribute('aria-hidden', 'true');
+    openBtn.setAttribute('aria-expanded', 'false');
+    if (returnFocus) { openBtn.focus(); }
+  }
+  openBtn.addEventListener('click', function () {
+    if (isOpen()) { closeNav(false); } else { openNav(); }
+  });
+  closeBtn.addEventListener('click', function () { closeNav(true); });
+  panel.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { closeNav(false); }
+  });
+  document.addEventListener('click', function (e) {
+    if (isOpen() && !panel.contains(e.target) && !openBtn.contains(e.target)) { closeNav(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { closeNav(true); }
+  });
+})();
+</script>
+
 <!-- RL1 persistent player -->
 <style>
   body{padding-bottom:106px}
@@ -179,10 +326,11 @@ setInterval(tick, 1000);
   .rl1p-vol-x{display:none}
   #rl1-mini.rl1-muted .rl1p-vol-x{display:block}
   #rl1-mini.rl1-muted .rl1p-vol-waves{display:none}
-  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:#d21f3c;color:#fff;border:none;border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:rgba(8,8,10,.97);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
   #rl1-mini.rl1-hidden{background:transparent;border-top:none}
   #rl1-mini.rl1-hidden .rl1p-bar,#rl1-mini.rl1-hidden .rl1p-pop{display:none}
   #rl1-mini.rl1-hidden #rl1-mini-tab{display:inline-flex;align-items:center;gap:7px}
+  #rl1-mini-tab .rl1p-live-dot{width:8px;height:8px;border-radius:50%;background:#d21f3c;animation:rl1pulse 1.2s ease-in-out infinite;flex:none}
   @media (max-width:640px){
     .rl1p-btn .lbl{display:none}
     .rl1p-btn{padding:8px 10px}
@@ -214,7 +362,7 @@ setInterval(tick, 1000);
       <input type="range" id="rl1-vol-slider" min="0" max="100" step="1" value="100" aria-label="Volume level">
     </div>
   </div>
-  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player">&#9654; RL1 Radio</button>
+  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player"><span class="rl1p-live-dot" aria-hidden="true"></span>LISTEN LIVE - RL1 RADIO</button>
   <audio id="rl1-mini-audio" preload="none"></audio>
 </div>
 <script>
@@ -438,8 +586,5 @@ setInterval(tick, 1000);
 })();
 </script>
 <script src="nav-persist.js"></script>
-<script>
-(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
-</script>
 </body>
 </html>

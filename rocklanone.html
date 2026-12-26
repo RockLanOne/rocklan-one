@@ -11,7 +11,6 @@
 <meta property="og:site_name" content="RockLan One Marketing Agency">
 <meta property="og:title" content="RockLan One Marketing Agency - www.RockLanOne.com | Elevate Your Brand Today">
 <meta property="og:description" content="Dedicated to innovative entertainment marketing, RockLan One Marketing Agency offers branding, consulting, and industry connections to amplify client success in music, events, and media.">
-<meta property="og:url" content="https://www.rocklanone.com/">
 <meta property="og:image" content="https://www.rocklanone.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="560">
@@ -20,9 +19,9 @@
 <meta name="twitter:title" content="RockLan One Marketing Agency - www.RockLanOne.com | Elevate Your Brand Today">
 <meta name="twitter:description" content="Dedicated to innovative entertainment marketing, RockLan One Marketing Agency offers branding, consulting, and industry connections to amplify client success in music, events, and media.">
 <meta name="twitter:image" content="https://www.rocklanone.com/og-image.jpg">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="revamp.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -33,22 +32,68 @@ gtag('config', 'G-T893PP3RGW');
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com/","email":"Info@RockLanOne.com","telephone":"(404) 867-3133","slogan":"The Foundation Of The New Industry","sameAs":["https://www.instagram.com/rocklanone"]}
 </script>
+<style>
+.page-banner{width:100%;height:auto;display:block}
+.kicker{font-family:'Montserrat',Arial,sans-serif;color:var(--red);font-weight:400;letter-spacing:.3em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.cta-band .kicker{color:#fff}
+.next-show{text-align:center;margin:0 auto;max-width:860px}
+.next-show .label{color:var(--red);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+.next-show h2{font-size:26px;margin:8px 0}
+.countdown{display:flex;gap:30px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.countdown b{display:block;font-size:18px;font-weight:700;color:var(--ink)}
+.countdown i{font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.grid{display:grid;gap:24px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.grid-2,.grid-3{grid-template-columns:1fr}}
+.card{background:var(--ink);border:none;padding:0 0 22px;text-align:left}
+.card img{width:100%;height:auto}
+.card .card-body{padding:18px 20px 0}
+.card .card-kicker{color:var(--red);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.card h3{font-size:18px;color:#fff;text-transform:uppercase;margin:6px 0 4px}
+.card p{color:#c9c9cd}
+.card .btn{border-color:#fff;color:#fff}
+.card .btn-red{border-color:var(--red);color:#fff}
+.btn-white{border-color:#fff;background:#fff;color:var(--red)}
+.section-white{background:#fff;color:var(--ink)}
+.center{text-align:center}
+.center p{margin-left:auto;margin-right:auto}
+.wrap-wide{max-width:none;margin:0 auto;padding:0 24px}
+</style>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
-<button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav">
-<a href="events">Events</a>
-<a href="rl1radio">Radio</a>
-<a href="rocklan-one-magazine">Magazine</a>
-<a href="services">Services</a>
-<a href="marketing">About Us</a>
-<a href="contact-us">Contact Us</a>
-</nav>
-</div></header>
-<img class="page-banner" src="images/rocklanone-00-rocklan-one.webp" alt="Rocklan One Marketing Agency promotional banner showing a stylish music studio with recording equipment, stage, microphone, laptop, and city skyline." width="1500" height="700" loading="lazy" decoding="async">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="home.html"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+  </div>
+  <div class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel-head">
+      <span class="nav-panel-title">Menu</span>
+      <button class="nav-panel-close" type="button" id="nav-close">Close</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="home.html"><span class="num">01</span>Home</a></li>
+        <li><a href="company.html"><span class="num">02</span>Company</a></li>
+        <li><a href="services.html"><span class="num">03</span>Services</a></li>
+        <li><a href="for-artists.html"><span class="num">04</span>For Artists</a></li>
+        <li><a href="businesses.html"><span class="num">05</span>For Businesses</a></li>
+        <li><a href="events.html"><span class="num">06</span>Events</a></li>
+        <li><a href="rl1radio.html"><span class="num">07</span>Radio</a></li>
+        <li><a href="rocklan-one-magazine.html"><span class="num">08</span>Magazine</a></li>
+        <li><a href="musicdistribution.html"><span class="num">09</span>Music Distribution</a></li>
+        <li><a href="all-access.html"><span class="num">10</span>Member Access</a></li>
+        <li><a href="contact-us.html"><span class="num">11</span>Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 <main>
+<img class="page-banner" src="images/rocklanone-00-rocklan-one.webp" alt="Rocklan One Marketing Agency promotional banner showing a stylish music studio with recording equipment, stage, microphone, laptop, and city skyline." width="1500" height="700" loading="lazy" decoding="async">
+
 <section class="hero">
 <div class="wrap">
 
@@ -105,7 +150,7 @@ setInterval(tick, 1000);
 <section class="section">
 <div class="wrap">
 <div class="grid grid-3">
-<article class="card"><img src="images/futuristic-femmes-cover-art.webp" alt="Futuristic Femmes, all-female Hip-Hop and R&B showcase, official SXSW 2027 stage, March 17, 2027, Austin, Texas artwork." width="1600" height="2133" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">March 17, 2027, Austin</div><h3>Futuristic Femmes</h3><p><a class="btn btn-red" href="futuristicfemmes">Artists Register Now</a></p></div></article>
+<article class="card"><img src="images/futuristic-femmes-cover-art.webp" alt="Futuristic Femmes, all-female Hip-Hop and R&B showcase, official SXSW 2027 stage, March 18, 2027, Austin, Texas artwork." width="1600" height="2133" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">March 18, 2027, Austin</div><h3>Futuristic Femmes</h3><p><a class="btn btn-red" href="futuristicfemmes">Artists Register Now</a></p></div></article>
 <article class="card"><img src="images/rocklanone-austin-texas-03.jpg" alt="Rocklan One concert series poster featuring a neon Austin, Texas sign, March 2027 date, and performer registration information." width="1086" height="1448" loading="lazy" decoding="async"><div class="card-body"><div class="card-kicker">March 17 - 20, Austin Texas</div><h3>RockLan One Concert Series</h3><p><a class="btn btn-red" href="austintexas2027">Artists Register Now</a></p></div></article>
 <div></div>
 </div>
@@ -121,14 +166,51 @@ setInterval(tick, 1000);
 <p><a class="btn btn-white" href="contact-us">Contact Us</a></p>
 </div>
 </section>
+
 </main>
-<footer class="site-footer"><div class="wrap">
-<img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
-<div class="name">RockLan One Marketing Agency</div>
-<div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
-<div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
-<div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
-</div></footer>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
+    <div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
+    <div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
+    <div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var panel = document.getElementById('nav-panel');
+  var openBtn = document.getElementById('menu-btn');
+  var closeBtn = document.getElementById('nav-close');
+  function isOpen() { return panel.classList.contains('open'); }
+  function openNav() {
+    panel.classList.add('open');
+    panel.setAttribute('aria-hidden', 'false');
+    openBtn.setAttribute('aria-expanded', 'true');
+  }
+  function closeNav(returnFocus) {
+    panel.classList.remove('open');
+    panel.setAttribute('aria-hidden', 'true');
+    openBtn.setAttribute('aria-expanded', 'false');
+    if (returnFocus) { openBtn.focus(); }
+  }
+  openBtn.addEventListener('click', function () {
+    if (isOpen()) { closeNav(false); } else { openNav(); }
+  });
+  closeBtn.addEventListener('click', function () { closeNav(true); });
+  panel.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { closeNav(false); }
+  });
+  document.addEventListener('click', function (e) {
+    if (isOpen() && !panel.contains(e.target) && !openBtn.contains(e.target)) { closeNav(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { closeNav(true); }
+  });
+})();
+</script>
+
 <!-- RL1 persistent player -->
 <style>
   body{padding-bottom:106px}
@@ -175,10 +257,11 @@ setInterval(tick, 1000);
   .rl1p-vol-x{display:none}
   #rl1-mini.rl1-muted .rl1p-vol-x{display:block}
   #rl1-mini.rl1-muted .rl1p-vol-waves{display:none}
-  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:#d21f3c;color:#fff;border:none;border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:rgba(8,8,10,.97);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
   #rl1-mini.rl1-hidden{background:transparent;border-top:none}
   #rl1-mini.rl1-hidden .rl1p-bar,#rl1-mini.rl1-hidden .rl1p-pop{display:none}
   #rl1-mini.rl1-hidden #rl1-mini-tab{display:inline-flex;align-items:center;gap:7px}
+  #rl1-mini-tab .rl1p-live-dot{width:8px;height:8px;border-radius:50%;background:#d21f3c;animation:rl1pulse 1.2s ease-in-out infinite;flex:none}
   @media (max-width:640px){
     .rl1p-btn .lbl{display:none}
     .rl1p-btn{padding:8px 10px}
@@ -210,7 +293,7 @@ setInterval(tick, 1000);
       <input type="range" id="rl1-vol-slider" min="0" max="100" step="1" value="100" aria-label="Volume level">
     </div>
   </div>
-  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player">&#9654; RL1 Radio</button>
+  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player"><span class="rl1p-live-dot" aria-hidden="true"></span>LISTEN LIVE - RL1 RADIO</button>
   <audio id="rl1-mini-audio" preload="none"></audio>
 </div>
 <script>
@@ -434,8 +517,5 @@ setInterval(tick, 1000);
 })();
 </script>
 <script src="nav-persist.js"></script>
-<script>
-(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
-</script>
 </body>
 </html>

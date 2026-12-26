@@ -11,7 +11,6 @@
 <meta property="og:site_name" content="RockLan One Marketing Agency">
 <meta property="og:title" content="New Music Mondays - Artist Performance Registration, RockLan One Marketing Agency - www.RockLanOne.com">
 <meta property="og:description" content="New Music Mondays performance opportunities, every Monday at 8:00 PM live at Stankonia Studios in Atlanta. Hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs. View performance packages and register online.">
-<meta property="og:url" content="https://www.rocklanone.com/newmusicmondays">
 <meta property="og:image" content="https://www.rocklanone.com/images/new-music-mondays-flyer.webp">
 <meta property="og:image:width" content="1086">
 <meta property="og:image:height" content="1448">
@@ -20,9 +19,9 @@
 <meta name="twitter:title" content="New Music Mondays - Artist Performance Registration, RockLan One Marketing Agency - www.RockLanOne.com">
 <meta name="twitter:description" content="New Music Mondays performance opportunities, every Monday at 8:00 PM live at Stankonia Studios in Atlanta. Hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs. View performance packages and register online.">
 <meta name="twitter:image" content="https://www.rocklanone.com/images/new-music-mondays-flyer.webp">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="revamp.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T893PP3RGW"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -31,112 +30,147 @@ gtag('js', new Date());
 gtag('config', 'G-T893PP3RGW');
 </script>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "RockLan One Marketing Agency",
-  "url": "https://www.rocklanone.com/newmusicmondays"
-}
+{"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com/","email":"Info@RockLanOne.com","telephone":"(404) 867-3133","slogan":"The Foundation Of The New Industry","sameAs":["https://www.instagram.com/rocklanone"]}
 </script>
+<style>
+.date-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.date-chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px;font:inherit;font-size:.92rem;cursor:pointer}
+.date-chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--muted);margin-right:8px;vertical-align:1px}
+.date-chip[aria-checked="true"]{border-color:var(--red);background:var(--cream)}
+.date-chip[aria-checked="true"] .dot{background:var(--red)}
+#selSummary{font-weight:700;margin:14px 0 4px}
+</style>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-<a class="brand" href="./"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
-<button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav class="main-nav" id="main-nav">
-<a href="./">Home</a>
-<a href="events">Events</a>
-<a href="rl1radio">Radio</a>
-<a href="rocklan-one-magazine">Magazine</a>
-<a href="services">Services</a>
-<a href="marketing">About Us</a>
-<a href="contact-us">Contact Us</a>
-</nav>
-</div></header>
-<style>
-.nmm-top{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-.nmm-flyer{width:100%;height:auto}
-.nmm-info .nmm-stats{justify-content:flex-start}
-.nmm-info .nmm-steps{grid-template-columns:1fr}
-.nmm-stats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:22px 0 4px}
-.nmm-stat{background:#101014;border:1px solid #26262c;border-radius:12px;padding:14px 22px;text-align:center;min-width:170px}
-.nmm-stat strong{display:block;font-size:1.45rem;color:#fff}
-.nmm-stat span{color:#b9b9c0;font-size:.9rem}
-.nmm-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
-.nmm-pkgs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
-.nmm-pkg .price{font-size:2rem;font-weight:900;color:#fff;margin:4px 0 10px}
-.nmm-pkg ul{margin:0 0 16px 18px;color:#d7d7dc}
-.nmm-pkg ul li{margin:6px 0}
-.date-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
-.date-chip{border:1px solid #3a3a42;background:#141419;color:#e8e8ec;border-radius:999px;padding:9px 14px;font:inherit;font-size:.92rem;cursor:pointer}
-.date-chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#55555f;margin-right:8px;vertical-align:1px}
-.date-chip[aria-checked="true"]{border-color:#d21f3c;background:#1d1114;color:#fff}
-.date-chip[aria-checked="true"] .dot{background:#d21f3c}
-#selSummary{font-weight:700;margin:14px 0 4px}
-.faq-item{margin:0 0 18px}
-.faq-item h3{margin:0 0 6px}
-@media (max-width:760px){.nmm-steps,.nmm-pkgs{grid-template-columns:1fr}.nmm-top{grid-template-columns:1fr}}
-</style>
 
-<div class="marquee-band"><span>NEW MUSIC MONDAYS - EVERY MONDAY AT 8:00 PM - STANKONIA STUDIOS - ATLANTA</span></div>
-<section class="hero"><div class="wrap">
-<div class="kicker">Weekly Monday Showcase - Atlanta</div>
-<h1>New Music Mondays</h1>
-<p class="lede">Performance opportunities every Monday at 8:00 PM, live at Stankonia Studios, 677 Antone St, Atlanta, GA. Hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs.</p>
-<p class="lede" id="nextMonday" style="font-weight:700"></p>
-</div></section>
-<section class="section"><div class="wrap">
-<div class="nmm-top">
-<div><img class="nmm-flyer" src="images/new-music-mondays-flyer.webp" alt="New Music Mondays official flyer: performance opportunities every Monday at 8:00 PM live at Stankonia Studios, 677 Antone St, Atlanta, GA, hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs. Artists, register to perform at newmusicmondays.com." width="1086" height="1448" decoding="async"></div>
-<div class="nmm-info">
-<h2>Atlanta's Weekly Monday Artist Showcase</h2>
-<p>Perform your music live, get heard in the room, and hear back from working DJs. New Music Mondays is hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs, every Monday night at Stankonia Studios.</p>
-<div class="nmm-stats">
-<div class="nmm-stat"><strong>700+</strong><span>Mondays</span></div>
-<div class="nmm-stat"><strong>7,000+</strong><span>Performers</span></div>
-<div class="nmm-stat"><strong>19 Years</strong><span>Of Coalition DJs</span></div>
-</div>
-<h2 style="margin-top:26px">How It Works</h2>
-<div class="nmm-steps">
-<div class="card"><div class="card-body"><h3>1. Sign Up Below</h3><p>Fill out the signup form below.</p></div></div>
-<div class="card"><div class="card-body"><h3>2. Lock Your Spot</h3><p>We will confirm your spot by email.</p></div></div>
-<div class="card"><div class="card-body"><h3>3. Perform Live</h3><p>Take the stage at Stankonia Studios on Monday night and perform live for the Coalition DJs.</p></div></div>
-</div>
-</div>
-</div>
-</div></section>
-<section class="section"><div class="wrap">
-<h2 class="center">Choose Your Slot</h2>
-<div class="nmm-pkgs">
-<div class="card nmm-pkg"><div class="card-body">
-<h3>Full Showcase</h3>
-<div class="price">$300</div>
-<ul>
-<li>3 songs, verse/hook each, or 2 full songs</li>
-<li>Plus Coalition DJs feedback</li>
-<li>Artist + 2 free guests</li>
-<li>Flyer posted on the Coalition DJs Instagram page</li>
-</ul>
-<button type="button" class="btn btn-red" onclick="selectPkg(0)">Sign Up, $300 Package</button>
-</div></div>
-<div class="card nmm-pkg"><div class="card-body">
-<h3>Single Song</h3>
-<div class="price">$100</div>
-<ul>
-<li>1 song performance slot</li>
-<li>Weekly Monday showcase</li>
-<li>Hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs</li>
-<li>Artist + 2 free guests</li>
-<li>Flyer posted on the Coalition DJs Instagram page</li>
-</ul>
-<button type="button" class="btn btn-red" onclick="selectPkg(1)">Sign Up, $100 Package</button>
-</div></div>
-</div>
-<p class="center" style="margin-top:18px">How it works: submit your registration, we confirm your spot by email, then pay to lock it in. Payment: Square or Cash App $DJFilthyRich. Sign up first, and we will confirm your spot and payment details by email. An optional Mic Drop: Back In The Booth add-on (+$200) is available in the signup form.</p>
-</div></section>
-<section class="section" id="register"><div class="wrap">
-<h2 class="center">Performance Signup</h2>
-<p class="center">Fill this in to sign up. Every field with a * is required.</p>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="home.html"><img src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444"></a>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+  </div>
+  <div class="nav-panel" id="nav-panel" aria-hidden="true">
+    <div class="nav-panel-head">
+      <span class="nav-panel-title">Menu</span>
+      <button class="nav-panel-close" type="button" id="nav-close">Close</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="home.html"><span class="num">01</span>Home</a></li>
+        <li><a href="company.html"><span class="num">02</span>Company</a></li>
+        <li><a href="services.html"><span class="num">03</span>Services</a></li>
+        <li><a href="for-artists.html"><span class="num">04</span>For Artists</a></li>
+        <li><a href="businesses.html"><span class="num">05</span>For Businesses</a></li>
+        <li><a href="events.html"><span class="num">06</span>Events</a></li>
+        <li><a href="rl1radio.html"><span class="num">07</span>Radio</a></li>
+        <li><a href="rocklan-one-magazine.html"><span class="num">08</span>Magazine</a></li>
+        <li><a href="musicdistribution.html"><span class="num">09</span>Music Distribution</a></li>
+        <li><a href="all-access.html"><span class="num">10</span>Member Access</a></li>
+        <li><a href="contact-us.html"><span class="num">11</span>Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <img src="images/new-music-mondays-flyer.webp" alt="New Music Mondays flyer, the weekly Monday artist showcase at Stankonia Studios in Atlanta hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs" width="1086" height="1448" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <p class="eyebrow">New Music Mondays, Every Monday at 8:00 PM, Stankonia Studios, Atlanta</p>
+          <h1>New Music Mondays</h1>
+          <p class="lead">Performance opportunities every Monday at 8:00 PM, live at Stankonia Studios, 677 Antone St, Atlanta, GA. Hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs.</p>
+          <p class="lead" id="nextMonday" style="font-weight:700"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Weekly Monday Showcase, Atlanta</p>
+        <h2>Atlanta's Weekly Monday Artist Showcase</h2>
+        <p>Perform your music live, get heard in the room, and hear back from working DJs. New Music Mondays is hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs, every Monday night at Stankonia Studios.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>700+</strong><span>Mondays</span></div>
+        <div class="stat"><strong>7,000+</strong><span>Performers</span></div>
+        <div class="stat"><strong>19</strong><span>Years Of Coalition DJs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-cream">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The Process</p>
+        <h2>How It Works</h2>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <p class="card-date">Step 1</p>
+          <h3>Sign Up Below</h3>
+          <p>Fill out the signup form below.</p>
+        </div>
+        <div class="card">
+          <p class="card-date">Step 2</p>
+          <h3>Lock Your Spot</h3>
+          <p>We will confirm your spot by email.</p>
+        </div>
+        <div class="card">
+          <p class="card-date">Step 3</p>
+          <h3>Perform Live</h3>
+          <p>Take the stage at Stankonia Studios on Monday night and perform live for the Coalition DJs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Packages</p>
+        <h2>Choose Your Slot</h2>
+      </div>
+      <div class="cards cols-2">
+        <div class="card">
+          <h3>Full Showcase</h3>
+          <p class="card-price">$300</p>
+          <ul>
+            <li>3 songs, verse/hook each, or 2 full songs</li>
+            <li>Coalition DJs feedback</li>
+            <li>Artist + 2 free guests</li>
+            <li>Flyer posted on the Coalition DJs Instagram page</li>
+          </ul>
+          <button type="button" class="btn btn-red" onclick="selectPkg(0)">Sign Up, $300 Package</button>
+        </div>
+        <div class="card">
+          <h3>Single Song</h3>
+          <p class="card-price">$100</p>
+          <ul>
+            <li>1 song performance slot</li>
+            <li>The weekly Monday showcase, hosted by DJ Filthy Rich and DJ Smooth with the Coalition DJs</li>
+            <li>Artist + 2 free guests</li>
+            <li>Flyer posted on the Coalition DJs Instagram page</li>
+          </ul>
+          <button type="button" class="btn btn-red" onclick="selectPkg(1)">Sign Up, $100 Package</button>
+        </div>
+      </div>
+      <p style="margin-top:22px">How it works: submit your registration, we confirm your spot by email, then pay to lock it in. Payment: Square or Cash App $DJFilthyRich. Sign up first, and we will confirm your spot and payment details by email. An optional Mic Drop: Back In The Booth add-on (+$200) is available in the signup form.</p>
+    </div>
+  </section>
+
+  <section class="section-cream" id="register">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Register</p>
+        <h2>Performance Signup</h2>
+        <p>Fill this in to sign up. Every field with a * is required.</p>
+      </div>
+      <div class="form-wrap">
 <form class="form-box" id="nmmSignup" data-endpoint="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
 <input type="hidden" name="_subject" value="RockLan One: Form Submission - New Music Mondays Performance Signup">
 <input type="hidden" name="_template" value="table">
@@ -171,26 +205,114 @@ gtag('config', 'G-T893PP3RGW');
 <p id="formStatus" role="status"></p>
 <p>Your signup will be confirmed by email.</p>
 </form>
-</div></section>
-<section class="section"><div class="wrap">
-<h2 class="center">Questions</h2>
-<div class="card"><div class="card-body">
-<div class="faq-item"><h3>When and where is New Music Monday?</h3><p>Every Monday at 8 PM at <a href="https://www.google.com/maps/search/?api=1&amp;query=Stankonia+Studios+677+Antone+St+Atlanta+GA" target="_blank" rel="noopener">Stankonia Studios, 677 Antone St, Atlanta, GA</a>.</p></div>
-<div class="faq-item"><h3>How do I pay?</h3><p>Pay with Square or Cash App $DJFilthyRich. Sign up first, and we will confirm your spot and payment details by email.</p></div>
-<div class="faq-item"><h3>Do I get feedback?</h3><p>Yes, the $300 package includes Coalition DJs feedback.</p></div>
-<div class="faq-item"><h3>Can I bring guests?</h3><p>Yes, all performing artists get 2 free guests at New Music Monday (artist + 2 free guests).</p></div>
-<div class="faq-item"><h3>What time should I arrive?</h3><p>Arrive by 7:30 PM, doors and show start at 8 PM.</p></div>
-<div class="faq-item"><h3>How do I send my music?</h3><p>Have your music ready as an MP3 to AirDrop at the venue, or email it when you pay to lock your spot.</p></div>
-<div class="faq-item" style="margin-bottom:0"><h3>Can I reschedule?</h3><p>Yes, if you need to move your date, let us know and we will reschedule you.</p></div>
-</div></div>
-</div></section>
-<footer class="site-footer"><div class="wrap">
-<img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
-<div class="name">RockLan One Marketing Agency</div>
-<div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
-<div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
-<div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
-</div></footer>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Good To Know</p>
+        <h2>Questions</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <h3>When and where is New Music Monday?</h3>
+          <p>Every Monday at 8 PM at <a href="https://www.google.com/maps/search/?api=1&amp;query=Stankonia+Studios+677+Antone+St+Atlanta+GA" target="_blank" rel="noopener">Stankonia Studios, 677 Antone St, Atlanta, GA</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I pay?</h3>
+          <p>Pay with Square or Cash App $DJFilthyRich. Sign up first, and we will confirm your spot and payment details by email.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do I get feedback?</h3>
+          <p>Yes, the $300 package includes Coalition DJs feedback.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I bring guests?</h3>
+          <p>Yes, all performing artists get 2 free guests at New Music Monday, artist + 2 free guests.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What time should I arrive?</h3>
+          <p>Arrive by 7:30 PM, doors and show start at 8 PM.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I send my music?</h3>
+          <p>Have your music ready as an MP3 to AirDrop at the venue, or email it when you pay to lock your spot.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I reschedule?</h3>
+          <p>Yes, if you need to move your date, let us know and we will reschedule you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+function nextMonday8pm(){var now=new Date();var et=new Date(now.toLocaleString('en-US',{timeZone:'America/New_York'}));var d=new Date(et);d.setHours(20,0,0,0);var add=(8-et.getDay())%7;d.setDate(et.getDate()+add);if(d<=et)d.setDate(d.getDate()+7);return new Date(now.getTime()+(d.getTime()-et.getTime()));}
+function selectPkg(i){var r=document.querySelectorAll('input[name="Package"]');if(r[i]){r[i].checked=true;updateSummary();}var f=document.getElementById('register');if(f)f.scrollIntoView({behavior:'smooth'});}
+function updateSummary(){var sel=document.querySelector('input[name="Package"]:checked');var s=document.getElementById('selSummary');if(!sel||!s)return;var is300=sel.value.indexOf('$300')===0;var total=is300?300:100;var name=is300?'$300 Package':'$100 Package';var md=document.getElementById('micdrop');if(md&&md.checked){total+=200;name+=' + Mic Drop Add-On';}s.textContent='Selected: '+name+', Total: $'+total;}
+(function(){
+var nm=document.getElementById('nextMonday');var target=nextMonday8pm();
+if(nm){nm.textContent='Next showcase: Monday, '+target.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'});}
+var box=document.getElementById('perfdateChips');var hidden=document.getElementById('perfdate');
+if(box&&hidden){var d=nextMonday8pm();for(var i=0;i<8;i++){var txt='Monday, '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'});var b=document.createElement('button');b.type='button';b.className='date-chip';b.setAttribute('role','radio');b.setAttribute('aria-checked',i===0?'true':'false');b.innerHTML='<span class="dot" aria-hidden="true"></span>'+txt;(function(btn,val){btn.addEventListener('click',function(){var all=box.querySelectorAll('.date-chip');for(var k=0;k<all.length;k++){all[k].setAttribute('aria-checked','false');}btn.setAttribute('aria-checked','true');hidden.value=val;});})(b,txt);box.appendChild(b);if(i===0){hidden.value=txt;}d=new Date(d.getTime()+7*24*60*60*1000);}}
+var radios=document.querySelectorAll('input[name="Package"]');for(var j=0;j<radios.length;j++){radios[j].addEventListener('change',updateSummary);}
+var md=document.getElementById('micdrop');if(md)md.addEventListener('change',updateSummary);updateSummary();
+var form=document.getElementById('nmmSignup');
+if(form){form.addEventListener('submit',function(e){e.preventDefault();var btn=document.getElementById('nmmSubmit');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending...';if(status)status.textContent='Sending...';
+var fd=new FormData(form);if(!document.getElementById('micdrop').checked){fd.set('Mic Drop Add-On','No');}
+fetch(form.getAttribute('data-endpoint'),{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw new Error('send failed');return r.json();}).then(function(j){if(String(j.success)!=='true'){throw new Error('send failed');}
+var pkg=fd.get('Package');var is300=String(pkg).indexOf('$300')===0;var payLink=is300?'https://square.link/u/lZKKnZiO':'https://square.link/u/W301Y6i2';var payAmt=is300?'$300':'$100';
+var html="<p style='font-size:1.1rem;'>Registration received! We will email you to confirm your spot and payment details.</p><p style='margin-top:12px;'>Pay now to lock your spot: <a href='"+payLink+"' target='_blank' rel='noopener'>Pay "+payAmt+" with Square</a> (or Cash App $DJFilthyRich).</p>";
+if(String(fd.get('Mic Drop Add-On')).indexOf('Yes')===0){html+="<p style='margin-top:8px;'>Mic Drop add-on: <a href='https://square.link/u/uUWz3KGA' target='_blank' rel='noopener'>Pay $200 with Square</a></p>";}
+form.innerHTML=html;}).catch(function(){btn.disabled=false;btn.textContent='Send Signup';if(status)status.textContent='Something went wrong, please try again, or email us at Info@RockLanOne.com.';});});}
+})();
+</script>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="footer-logo" src="images/rocklan-one-logo-wide.jpg" alt="RockLan One Marketing Agency logo" width="2564" height="444">
+    <div class="tag">&ldquo;The Foundation Of The New Industry&rdquo;</div>
+    <div class="contact">E: <a href="mailto:Info@RockLanOne.com">Info@RockLanOne.com</a> &middot; IG: <a href="https://www.instagram.com/rocklanone" target="_blank" rel="noopener">@RockLanOne</a> &middot; W: <a href="https://www.rocklanone.com">www.RockLanOne.com</a></div>
+    <div class="contact"><a href="all-access">RockLan One All Access Pass</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var panel = document.getElementById('nav-panel');
+  var openBtn = document.getElementById('menu-btn');
+  var closeBtn = document.getElementById('nav-close');
+  function isOpen() { return panel.classList.contains('open'); }
+  function openNav() {
+    panel.classList.add('open');
+    panel.setAttribute('aria-hidden', 'false');
+    openBtn.setAttribute('aria-expanded', 'true');
+  }
+  function closeNav(returnFocus) {
+    panel.classList.remove('open');
+    panel.setAttribute('aria-hidden', 'true');
+    openBtn.setAttribute('aria-expanded', 'false');
+    if (returnFocus) { openBtn.focus(); }
+  }
+  openBtn.addEventListener('click', function () {
+    if (isOpen()) { closeNav(false); } else { openNav(); }
+  });
+  closeBtn.addEventListener('click', function () { closeNav(true); });
+  panel.addEventListener('click', function (e) {
+    if (e.target.closest('a')) { closeNav(false); }
+  });
+  document.addEventListener('click', function (e) {
+    if (isOpen() && !panel.contains(e.target) && !openBtn.contains(e.target)) { closeNav(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { closeNav(true); }
+  });
+})();
+</script>
+
 <!-- RL1 persistent player -->
 <style>
   body{padding-bottom:106px}
@@ -237,10 +359,11 @@ gtag('config', 'G-T893PP3RGW');
   .rl1p-vol-x{display:none}
   #rl1-mini.rl1-muted .rl1p-vol-x{display:block}
   #rl1-mini.rl1-muted .rl1p-vol-waves{display:none}
-  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:#d21f3c;color:#fff;border:none;border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+  #rl1-mini-tab{display:none;position:absolute;right:16px;bottom:12px;background:rgba(8,8,10,.97);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 16px;font-size:.8rem;font-weight:800;letter-spacing:.08em;cursor:pointer;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.5)}
   #rl1-mini.rl1-hidden{background:transparent;border-top:none}
   #rl1-mini.rl1-hidden .rl1p-bar,#rl1-mini.rl1-hidden .rl1p-pop{display:none}
   #rl1-mini.rl1-hidden #rl1-mini-tab{display:inline-flex;align-items:center;gap:7px}
+  #rl1-mini-tab .rl1p-live-dot{width:8px;height:8px;border-radius:50%;background:#d21f3c;animation:rl1pulse 1.2s ease-in-out infinite;flex:none}
   @media (max-width:640px){
     .rl1p-btn .lbl{display:none}
     .rl1p-btn{padding:8px 10px}
@@ -272,7 +395,7 @@ gtag('config', 'G-T893PP3RGW');
       <input type="range" id="rl1-vol-slider" min="0" max="100" step="1" value="100" aria-label="Volume level">
     </div>
   </div>
-  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player">&#9654; RL1 Radio</button>
+  <button id="rl1-mini-tab" type="button" aria-label="Show RockLan One Radio player"><span class="rl1p-live-dot" aria-hidden="true"></span>LISTEN LIVE - RL1 RADIO</button>
   <audio id="rl1-mini-audio" preload="none"></audio>
 </div>
 <script>
@@ -495,54 +618,6 @@ gtag('config', 'G-T893PP3RGW');
   updateVolUi();
 })();
 </script>
-
-<script>
-function nextMonday8pm(){var now=new Date();var et=new Date(now.toLocaleString('en-US',{timeZone:'America/New_York'}));var d=new Date(et);d.setHours(20,0,0,0);var add=(8-et.getDay())%7;d.setDate(et.getDate()+add);if(d<=et)d.setDate(d.getDate()+7);return new Date(now.getTime()+(d.getTime()-et.getTime()));}
-function selectPkg(i){var r=document.querySelectorAll('input[name="Package"]');if(r[i]){r[i].checked=true;updateSummary();}var f=document.getElementById('register');if(f)f.scrollIntoView({behavior:'smooth'});}
-function updateSummary(){var sel=document.querySelector('input[name="Package"]:checked');var s=document.getElementById('selSummary');if(!sel||!s)return;var is300=sel.value.indexOf('$300')===0;var total=is300?300:100;var name=is300?'$300 Package':'$100 Package';var md=document.getElementById('micdrop');if(md&&md.checked){total+=200;name+=' + Mic Drop Add-On';}s.textContent='Selected: '+name+', Total: $'+total;}
-(function(){
-var nm=document.getElementById('nextMonday');var target=nextMonday8pm();
-if(nm){nm.textContent='Next showcase: Monday, '+target.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'});}
-var box=document.getElementById('perfdateChips');var hidden=document.getElementById('perfdate');
-if(box&&hidden){var d=nextMonday8pm();for(var i=0;i<8;i++){var txt='Monday, '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'});var b=document.createElement('button');b.type='button';b.className='date-chip';b.setAttribute('role','radio');b.setAttribute('aria-checked',i===0?'true':'false');b.innerHTML='<span class="dot" aria-hidden="true"></span>'+txt;(function(btn,val){btn.addEventListener('click',function(){var all=box.querySelectorAll('.date-chip');for(var k=0;k<all.length;k++){all[k].setAttribute('aria-checked','false');}btn.setAttribute('aria-checked','true');hidden.value=val;});})(b,txt);box.appendChild(b);if(i===0){hidden.value=txt;}d=new Date(d.getTime()+7*24*60*60*1000);}}
-var radios=document.querySelectorAll('input[name="Package"]');for(var j=0;j<radios.length;j++){radios[j].addEventListener('change',updateSummary);}
-var md=document.getElementById('micdrop');if(md)md.addEventListener('change',updateSummary);updateSummary();
-var form=document.getElementById('nmmSignup');
-if(form){form.addEventListener('submit',function(e){e.preventDefault();var btn=document.getElementById('nmmSubmit');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending...';if(status)status.textContent='Sending...';
-var fd=new FormData(form);if(!document.getElementById('micdrop').checked){fd.set('Mic Drop Add-On','No');}
-fetch(form.getAttribute('data-endpoint'),{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw new Error('send failed');return r.json();}).then(function(j){if(String(j.success)!=='true'){throw new Error('send failed');}
-var pkg=fd.get('Package');var is300=String(pkg).indexOf('$300')===0;var payLink=is300?'https://square.link/u/lZKKnZiO':'https://square.link/u/W301Y6i2';var payAmt=is300?'$300':'$100';
-var html="<p style='font-size:1.1rem;'>Registration received! We will email you to confirm your spot and payment details.</p><p style='margin-top:12px;'>Pay now to lock your spot: <a href='"+payLink+"' target='_blank' rel='noopener'>Pay "+payAmt+" with Square</a> (or Cash App $DJFilthyRich).</p>";
-if(String(fd.get('Mic Drop Add-On')).indexOf('Yes')===0){html+="<p style='margin-top:8px;'>Mic Drop add-on: <a href='https://square.link/u/uUWz3KGA' target='_blank' rel='noopener'>Pay $200 with Square</a></p>";}
-form.innerHTML=html;}).catch(function(){btn.disabled=false;btn.textContent='Send Signup';if(status)status.textContent='Something went wrong, please try again, or email us at Info@RockLanOne.com.';});});}
-})();
-</script>
-<script>
-document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (form) {
-  form.addEventListener('submit', function (event) {
-    event.preventDefault();
-    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
-    }).then(function (response) {
-      if (!response.ok) { throw new Error('send failed'); }
-      return response.json();
-    }).then(function (j) {
-      if (String(j.success) !== 'true') { throw new Error('send failed'); }
-      var next = form.querySelector('input[name="_next"]');
-      if (next && next.value) { window.location.href = next.value; }
-      else { window.location.reload(); }
-    }).catch(function () {
-      alert('Something went wrong sending the form. Please try again, or email us at Info@RockLanOne.com.');
-    });
-  });
-});
-</script>
 <script src="nav-persist.js"></script>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-<script>
-(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
-</script>
 </body>
 </html>
