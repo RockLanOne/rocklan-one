@@ -62,6 +62,17 @@ gtag('config', 'G-T893PP3RGW');
 .station-logo{width:180px;height:auto;margin:0 auto 24px}
 .promo-stack{grid-template-columns:1fr}
 .promo-stack img{width:100%;height:auto}
+
+.rlo-np{max-width:760px;margin:0 auto}
+.rlo-np-cover{width:180px;height:180px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--cream);flex:none}
+.rlo-su{max-width:560px;margin:0 auto;text-align:center}
+.rlo-su-fields{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.rlo-su-fields input{flex:1 1 200px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;font:inherit}
+.rlo-su .cf-turnstile{display:flex;justify-content:center;margin:14px 0}
+.rlo-su-status{display:none;margin-top:12px;padding:12px 14px;border-radius:8px}
+.rlo-su-status.ok{display:block;background:#e7f6e9;border:1px solid #9ed3a5}
+.rlo-su-status.err{display:block;background:#fdeaea;border:1px solid #e5a3a3}
+.rlo-su-consent{font-size:.85rem;color:var(--muted);margin-top:10px}
 </style>
 <style>
   .rl1s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -96,6 +107,7 @@ gtag('config', 'G-T893PP3RGW');
 .rlo-stat-lab{display:block;margin-top:6px;font-size:.68rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
 @media(max-width:760px){.rlo-stats{grid-template-columns:repeat(2,1fr)}}
 </style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -209,7 +221,7 @@ gtag('config', 'G-T893PP3RGW');
       </table>
       <p class="rlo-method">Week of December 21 to 27, 2026. Ranked by verified RL1 Radio spins, monitored by Digital Radio Tracker and Mediabase. Station IDs are excluded.</p>
       <div class="btn-row">
-        <a class="btn btn-dark" href="https://www.rl1radio.com/top-10" target="_blank" rel="noopener">View the Full Priority Playlist Top 10</a>
+        <a class="btn btn-dark" href="rl1radiotop10">View the Full Priority Playlist Top 10</a>
       </div>
       <div class="section-head" style="margin-top:44px">
         <p class="eyebrow">Verified Airplay</p>
@@ -217,7 +229,7 @@ gtag('config', 'G-T893PP3RGW');
         <p>Explore documented station activity and verified spin reports from RL1 Radio.</p>
       </div>
       <div class="btn-row">
-        <a class="btn btn-ghost" href="https://www.rl1radio.com/top-10" target="_blank" rel="noopener">Explore Verified Airplay</a>
+        <a class="btn btn-ghost" href="rl1radiotop10#airplay">Explore Verified Airplay</a>
       </div>
       <div class="rlo-stats">
         <div class="rlo-stat"><span class="rlo-stat-num">19,621</span><span class="rlo-stat-lab">Total listeners per month</span></div>
@@ -327,8 +339,19 @@ gtag('config', 'G-T893PP3RGW');
         <h2>Now Playing</h2>
         <p>Explore the records currently in rotation and discover what is moving across the station.</p>
       </div>
-      <div class="btn-row">
-        <a class="btn btn-dark" href="https://www.rl1radio.com/now-playing" target="_blank" rel="noopener">View Now Playing</a>
+      <div class="rlo-np">
+        <div class="npwrap">
+          <img class="rlo-np-cover" id="rlo-np-cover" src="images/rocklan-one-radio-og-image.jpg" alt="Now playing artwork" width="180" height="180">
+          <div class="npmeta">
+            <p class="nplabel">On Air Now</p>
+            <div class="nptitle" id="rlo-np-title">Loading the current track</div>
+            <div class="npartist" id="rlo-np-artist"></div>
+          </div>
+        </div>
+        <div class="recent">
+          <h3>Recently Played</h3>
+          <div id="rlo-np-recent"><p class="playerstatus">The last songs on the station will appear here as they play.</p></div>
+        </div>
       </div>
     </div>
   </section>
@@ -354,7 +377,7 @@ gtag('config', 'G-T893PP3RGW');
         <p>Connect your business with RL1 Radio through available advertising and station partnership opportunities. Explore formats designed around station programming, music discovery and cultural engagement.</p>
       </div>
       <div class="btn-row">
-        <a class="btn btn-dark" href="https://www.rl1radio.com/sponsorships" target="_blank" rel="noopener">Explore Radio Sponsorships</a>
+        <a class="btn btn-dark" href="rl1radiosponsorships">Explore Radio Sponsorships</a>
       </div>
     </div>
   </section>
@@ -395,9 +418,17 @@ gtag('config', 'G-T893PP3RGW');
         <h2>Join the RL1 List</h2>
         <p>Stay informed about new music, radio opportunities, station announcements and SoundStage dates.</p>
       </div>
-      <div class="btn-row">
-        <a class="btn btn-dark" href="https://www.rl1radio.com/" target="_blank" rel="noopener">Join the RL1 List</a>
-      </div>
+      <form class="rlo-su" id="rloSignupForm" novalidate>
+        <div class="rlo-su-fields">
+          <input type="text" id="rlo-su-name" name="First Name" placeholder="First name (optional)" autocomplete="given-name">
+          <input type="email" id="rlo-su-email" name="Email" placeholder="Email address" required autocomplete="email">
+        </div>
+        <div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM"></div>
+        <button class="btn btn-dark" type="submit" id="rloSignupBtn">Join The List</button>
+        <div class="rlo-su-status" id="rloSignupStatus" role="status"></div>
+        <p class="rlo-su-consent">By signing up you agree to receive email from RockLan One Radio. Unsubscribe anytime.</p>
+      </form>
     </div>
   </section>
 
@@ -886,5 +917,88 @@ gtag('config', 'G-T893PP3RGW');
 })();
 </script>
 <script src="nav-persist.js"></script>
+
+<script>
+(function () {
+  var STATUS_URL = "https://public.radio.co/stations/sb1dbca814/status";
+  var HISTORY_URL = "https://public.radio.co/stations/sb1dbca814/history";
+  var FALLBACK = "images/rocklan-one-radio-og-image.jpg";
+  function esc(s) { return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function fmtTime(iso) { if (!iso) return ""; var d = new Date(iso); if (isNaN(d.getTime())) return ""; return d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); }
+  function splitTitle(full) {
+    var title = full || "", artist = "";
+    if (title.indexOf(" - ") > 0) { var parts = title.split(" - "); artist = parts.shift(); title = parts.join(" - "); }
+    return { title: title, artist: artist };
+  }
+  function pollStatus() {
+    var titleEl = document.getElementById('rlo-np-title');
+    if (!titleEl) return;
+    fetch(STATUS_URL, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (data) {
+      var ct = data && data.current_track;
+      if (!ct || !ct.title) return;
+      var st = splitTitle(ct.title);
+      titleEl.textContent = st.title;
+      var artist = ct.artist || st.artist;
+      document.getElementById('rlo-np-artist').textContent = artist || "";
+      var art = ct.artwork_url_large || ct.artwork_url;
+      if (art) document.getElementById('rlo-np-cover').setAttribute('src', art);
+    }).catch(function () {});
+  }
+  function pollHistory() {
+    var recentEl = document.getElementById('rlo-np-recent');
+    if (!recentEl) return;
+    fetch(HISTORY_URL, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (data) {
+      if (!data || !Array.isArray(data.tracks) || !data.tracks.length) return;
+      var html = "";
+      data.tracks.slice(0, 10).forEach(function (tr) {
+        var st = splitTitle(tr.title);
+        html += '<div class="rrow"><img src="' + esc(tr.artwork_url || FALLBACK) + '" alt="' + esc(tr.title) + ' cover art">'
+          + '<div><div class="rt">' + esc(st.title) + '</div><div class="ra">' + esc(st.artist) + '</div></div>'
+          + '<div class="rtime">' + esc(fmtTime(tr.start_time)) + '</div></div>';
+      });
+      recentEl.innerHTML = html;
+    }).catch(function () {});
+  }
+  function start() { pollStatus(); pollHistory(); }
+  start();
+  setInterval(pollStatus, 20000);
+  setInterval(pollHistory, 30000);
+  window.addEventListener('pageshow', start);
+})();
+</script>
+<script>
+(function () {
+  var form = document.getElementById('rloSignupForm');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var status = document.getElementById('rloSignupStatus');
+    var btn = document.getElementById('rloSignupBtn');
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    if (form.querySelector('[name="_honey"]').value) { return; }
+    var fd = new FormData();
+    new FormData(form).forEach(function (v, k) { if (k !== '_honey') fd.append(k, v); });
+    fd.append('_subject', 'RL1 Radio Email Signup');
+    fd.append('_template', 'table');
+    fd.append('_to', 'info@rl1radio.com');
+    btn.disabled = true; btn.textContent = 'Joining...';
+    status.className = 'rlo-su-status'; status.style.display = 'none';
+    fetch('https://rocklan-forms.rocklanone.workers.dev/', {
+      method: 'POST', body: fd, headers: { 'Accept': 'application/json' }
+    }).then(function (r) {
+      if (!r.ok) { throw new Error('send failed'); }
+      return r.json();
+    }).then(function (j) {
+      if (String(j.success) !== 'true') { throw new Error('send failed'); }
+      status.className = 'rlo-su-status ok'; status.style.display = 'block';
+      status.textContent = 'You are on the list. Watch your inbox for new music, rotation openings, and SoundStage dates.';
+      form.reset();
+    }).catch(function () {
+      status.className = 'rlo-su-status err'; status.style.display = 'block';
+      status.textContent = 'Something went wrong. Please try again.';
+    }).finally(function () { btn.disabled = false; btn.textContent = 'Join The List'; });
+  });
+})();
+</script>
 </body>
 </html>

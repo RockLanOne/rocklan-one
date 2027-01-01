@@ -32,6 +32,7 @@ gtag('config', 'G-T893PP3RGW');
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"RockLan One Marketing Agency","url":"https://www.rocklanone.com/","email":"Info@RockLanOne.com","telephone":"(404) 867-3133","slogan":"The Foundation Of The New Industry","sameAs":["https://www.instagram.com/rocklanoneagency"]}
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
 
@@ -73,7 +74,7 @@ gtag('config', 'G-T893PP3RGW');
       <p class="banner-tag">RockLan One Distribution, a joint venture with Too Lost.</p>
       <div class="btn-row">
         <a class="btn btn-red" href="#plans">Explore Distribution Plans</a>
-        <a class="btn" href="https://poweredbyrocklanone.com/portal/" target="_blank" rel="noopener">Artist Portal</a>
+        <a class="btn" href="#portal">Artist Portal</a>
       </div>
     </div>
   </section>
@@ -151,7 +152,7 @@ gtag('config', 'G-T893PP3RGW');
             <li>Core distribution and royalty reporting</li>
             <li>Email support for account and distribution issues</li>
           </ul>
-          <a class="btn btn-red" href="https://poweredbyrocklanone.com/apply/?plan=debut" target="_blank" rel="noopener">Apply for Debut</a>
+          <a class="btn btn-red" href="musicdistribution?plan=debut#apply">Apply for Debut</a>
         </div>
         <div class="card">
           <h3>Foundation</h3>
@@ -163,7 +164,7 @@ gtag('config', 'G-T893PP3RGW');
             <li>1 RL1 Radio campaign per year</li>
             <li>Available live opportunity consideration</li>
           </ul>
-          <a class="btn btn-red" href="https://poweredbyrocklanone.com/apply/?plan=foundation" target="_blank" rel="noopener">Apply for Foundation</a>
+          <a class="btn btn-red" href="musicdistribution?plan=foundation#apply">Apply for Foundation</a>
         </div>
         <div class="card dist-featured">
           <span class="dist-badge">Featured Plan</span>
@@ -176,7 +177,7 @@ gtag('config', 'G-T893PP3RGW');
             <li>2 strategy sessions, 30 minutes each</li>
             <li>2 rollout checklists and results reviews</li>
           </ul>
-          <a class="btn btn-red" href="https://poweredbyrocklanone.com/apply/?plan=momentum" target="_blank" rel="noopener">Apply for Momentum</a>
+          <a class="btn btn-red" href="musicdistribution?plan=momentum#apply">Apply for Momentum</a>
         </div>
         <div class="card">
           <h3>Signature</h3>
@@ -188,7 +189,7 @@ gtag('config', 'G-T893PP3RGW');
             <li>4 strategy sessions, 30 minutes each</li>
             <li>Named coordinator for included services</li>
           </ul>
-          <a class="btn btn-red" href="https://poweredbyrocklanone.com/apply/?plan=signature" target="_blank" rel="noopener">Apply for Signature</a>
+          <a class="btn btn-red" href="musicdistribution?plan=signature#apply">Apply for Signature</a>
         </div>
       </div>
     </div>
@@ -375,6 +376,75 @@ gtag('config', 'G-T893PP3RGW');
     </div>
   </section>
 
+  <section id="apply">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Apply</p>
+        <h2>Apply for Distribution</h2>
+        <p>Complete the application on this page. Applications are reviewed, and no payment is collected when you apply. Accepted artists receive the applicable agreement and commercial details before enrollment or payment.</p>
+      </div>
+      <form class="dist-form" action="https://rocklan-forms.rocklanone.workers.dev/" method="POST">
+        <input type="hidden" name="_subject" value="RockLan One Distribution: Distribution Application">
+        <div aria-hidden="true" style="position:absolute;left:-9999px"><label>Leave blank<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <h3>Choose a plan. Introduce the artist.</h3>
+        <p class="fintro">You can change the plan before you finish. One primary artist per account. Multi-artist requests receive a separate review.</p>
+        <div class="fgrid">
+          <div class="field"><label for="df-plan_id">Selected annual plan *</label><select id="df-plan_id" name="plan_id" required><option value="">Choose an option</option><option value="debut">Debut , $99/year</option><option value="foundation">Foundation , $500/year</option><option value="momentum">Momentum , $1,500/year</option><option value="signature">Signature , $3,000/year</option></select></div>
+          <div class="field"><label for="df-applicant_type">I am applying as *</label><select id="df-applicant_type" name="applicant_type" required><option value="">Choose an option</option><option value="Artist">Artist</option><option value="Manager">Manager</option><option value="Label">Label</option></select></div>
+          <div class="field"><label for="df-contact_name">Contact name *</label><input id="df-contact_name" name="contact_name" type="text" required></div>
+          <div class="field"><label for="df-email">Email address *</label><input id="df-email" name="email" type="email" required></div>
+          <div class="field"><label for="df-phone">Phone number</label><input id="df-phone" name="phone" type="tel"></div>
+          <div class="field"><label for="df-artist_name">Artist or project name *</label><input id="df-artist_name" name="artist_name" type="text" required></div>
+          <div class="field"><label for="df-organization">Management or label name</label><input id="df-organization" name="organization" type="text"></div>
+          <div class="field"><label for="df-city">City *</label><input id="df-city" name="city" type="text" required></div>
+          <div class="field"><label for="df-region">State or region *</label><input id="df-region" name="region" type="text" required></div>
+          <div class="field"><label for="df-country">Country *</label><input id="df-country" name="country" type="text" required></div>
+          <div class="field"><label for="df-genre">Primary genre *</label><select id="df-genre" name="genre" required><option value="">Choose an option</option><option value="Hip-Hop">Hip-Hop</option><option value="R&amp;B">R&amp;B</option><option value="Hip-Hop and R&amp;B">Hip-Hop and R&amp;B</option><option value="Pop">Pop</option><option value="Rock">Rock</option><option value="Other">Other</option></select></div>
+          <div class="field"><label for="df-profile_url">Artist profile or website</label><input id="df-profile_url" name="profile_url" type="url"></div>
+          <div class="field"><label for="df-age_status">Age and authority *</label><select id="df-age_status" name="age_status" required><option value="">Choose an option</option><option value="I am 18 or older">I am 18 or older</option><option value="An authorized adult will handle enrollment">An authorized adult will handle enrollment</option></select></div>
+        </div>
+        <label class="check"><input type="checkbox" name="authority" id="df-authority"><span>I am authorized to discuss this artist's distribution and services.</span></label>
+        <h3>Tell us about the next release.</h3>
+        <p class="fintro">Share links at this stage. Final audio, artwork, rights documents, and payout details belong in secure onboarding after acceptance.</p>
+        <div class="fgrid">
+          <div class="field"><label for="df-music_url">Music link *</label><input id="df-music_url" name="music_url" type="url" required></div>
+          <div class="field"><label for="df-release_path">Project type *</label><select id="df-release_path" name="release_path" required><option value="">Choose an option</option><option value="New release">New release</option><option value="Catalog transfer">Catalog transfer</option><option value="New release and catalog transfer">New release and catalog transfer</option><option value="Planning my first release">Planning my first release</option></select></div>
+          <div class="field"><label for="df-release_type">Next release format *</label><select id="df-release_type" name="release_type" required><option value="">Choose an option</option><option value="Single">Single</option><option value="EP">EP</option><option value="Album">Album</option><option value="Catalog only">Catalog only</option><option value="Not decided">Not decided</option></select></div>
+          <div class="field"><label for="df-release_date">Preferred release date</label><input id="df-release_date" name="release_date" type="date"></div>
+          <div class="field"><label for="df-catalog_count">Number of existing releases</label><input id="df-catalog_count" name="catalog_count" type="number"></div>
+          <div class="field"><label for="df-current_distributor">Current distributor *</label><input id="df-current_distributor" name="current_distributor" type="text" required></div>
+          <div class="field"><label for="df-transfer_issue">Any active distributor or rights issue? *</label><select id="df-transfer_issue" name="transfer_issue" required><option value="">Choose an option</option><option value="No known issue">No known issue</option><option value="Yes, I need to discuss it">Yes, I need to discuss it</option><option value="Not sure">Not sure</option></select></div>
+          <div class="field"><label for="df-rights_status">Do you control the rights needed to release the music? *</label><select id="df-rights_status" name="rights_status" required><option value="">Choose an option</option><option value="Yes, all rights are cleared">Yes, all rights are cleared</option><option value="Some licenses or permissions are pending">Some licenses or permissions are pending</option><option value="I need help understanding the requirements">I need help understanding the requirements</option></select></div>
+        </div>
+        <div class="field"><label for="df-goals">What would make this plan useful for your next release? *</label><textarea id="df-goals" name="goals" required maxlength="2500"></textarea></div>
+        <div class="fgrid">
+          <div class="field"><label for="df-priority_service">Main priority *</label><select id="df-priority_service" name="priority_service" required><option value="">Choose an option</option><option value="Distribution">Distribution</option><option value="Release planning">Release planning</option><option value="RL1 Radio">RL1 Radio</option><option value="Available live opportunities">Available live opportunities</option><option value="Catalog transfer">Catalog transfer</option><option value="Broader marketing campaign">Broader marketing campaign</option></select></div>
+          <div class="field"><label for="df-referral_source">How did you hear about us?</label><select id="df-referral_source" name="referral_source"><option value="">Choose an option</option><option value="RockLan One">RockLan One</option><option value="RL1 Radio">RL1 Radio</option><option value="Priority Playlist">Priority Playlist</option><option value="Instagram">Instagram</option><option value="Search">Search</option><option value="Studio or manager referral">Studio or manager referral</option><option value="Other">Other</option></select></div>
+        </div>
+        <h3>Review your selected plan and details.</h3>
+        <p class="fintro">Confirm the annual price and the information you would send. Applying does not enroll you or create a payment obligation.</p>
+        <label class="check"><input type="checkbox" name="application_consent" required><span>I confirm the information is accurate and authorize a response about this application. I have read the <a href="privacy" target="_blank" rel="noopener">privacy notice</a>. This is not a distribution agreement.</span></label>
+        <label class="check"><input type="checkbox" name="marketing_opt_in"><span>Send me optional RockLan One news and opportunities. I can unsubscribe. This is not required to apply.</span></label>
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM"></div>
+        <button class="btn btn-red" type="submit">Submit Application</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-cream" id="portal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Artist Portal</p>
+        <h2>Your Artist Portal</h2>
+        <p>Artist portal access is provided once you are accepted and enrolled. Accepted artists receive their portal access directly from the RockLan One Distribution team, and use it to manage releases and view reporting.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-dark" href="#apply">Apply for Distribution</a>
+        <a class="btn btn-ghost" href="contact-us">Contact the Team</a>
+      </div>
+    </div>
+  </section>
+
   <section class="section-red">
     <div class="wrap">
       <div class="section-head">
@@ -383,8 +453,8 @@ gtag('config', 'G-T893PP3RGW');
         <p>Explore RockLan One Distribution and find the support that fits your music career.</p>
       </div>
       <div class="btn-row">
-        <a class="btn btn-dark" href="https://poweredbyrocklanone.com/" target="_blank" rel="noopener">Visit Distribution Website</a>
-        <a class="btn btn-dark" href="https://poweredbyrocklanone.com/portal/" target="_blank" rel="noopener">Artist Portal</a>
+        <a class="btn btn-dark" href="#apply">Apply for Distribution</a>
+        <a class="btn btn-dark" href="#portal">Artist Portal</a>
       </div>
     </div>
   </section>
@@ -508,6 +578,19 @@ gtag('config', 'G-T893PP3RGW');
 .dist-table-wrap{overflow-x:auto}
 .dist-featured{border:2px solid var(--red);box-shadow:0 10px 30px rgba(200,16,46,.18)}
 .dist-badge{display:inline-block;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+
+.dist-form{max-width:820px;margin:0 auto;text-align:left}
+.dist-form .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.dist-form .fgrid{grid-template-columns:1fr}}
+.dist-form .field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.dist-form label{font-weight:600;font-size:.92rem}
+.dist-form input[type=text],.dist-form input[type=email],.dist-form input[type=tel],.dist-form input[type=url],.dist-form input[type=date],.dist-form input[type=number],.dist-form select,.dist-form textarea{padding:12px 14px;border:1px solid var(--line);border-radius:8px;font:inherit;width:100%}
+.dist-form textarea{min-height:110px}
+.dist-form h3{margin:26px 0 4px}
+.dist-form .fintro{color:var(--muted);margin:0 0 14px}
+.dist-form .check{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:400}
+.dist-form .check input{margin-top:4px}
+.dist-form .cf-turnstile{margin:16px 0}
 </style>
 <div id="rl1-mini" role="region" aria-label="RockLan One Radio player">
   <div class="rl1p-bar">
@@ -755,5 +838,14 @@ gtag('config', 'G-T893PP3RGW');
 })();
 </script>
 <script src="nav-persist.js"></script>
+
+<script>
+(function () {
+  var p = new URLSearchParams(location.search).get('plan');
+  if (!p) return;
+  var s = document.getElementById('df-plan_id');
+  if (s) { s.value = p; }
+})();
+</script>
 </body>
 </html>
