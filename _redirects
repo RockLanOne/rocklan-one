@@ -1,0 +1,31 @@
+# Legacy URL redirects, January 1, 2027. Built from the Search Console
+# Page indexing report (33 legacy 404s). Only URLs with a real successor
+# are redirected. Artist-name and unknown legacy URLs with no successor
+# (/content, /shopnow, /realinklord, /kehlani, /latto, /cashcobain, /pwk)
+# are intentionally left as 404.
+/rl1radiodazesummit /past-events 301
+/atxaustintexas2026 /past-event-atx-2026 301
+/theweoutsidestage-registration /events 301
+/newrhymecinema https://www.rl1radio.com/new-rhyme-cinema 301
+/newrhymecinemastage-registration /newmusicmondays 301
+/loudon7th2026 /past-events 301
+/priorityplaylistmain. /priorityplaylistsoundstage 301
+/plugnplay /events 301
+/nowbooking /contact-us 301
+/priorityplaylistoct7 /past-events 301
+/collisioncoursetampa /past-events 301
+/collisioncourse /past-events 301
+/atxaustintexas2025 /past-event-atx-2025 301
+/priorityplaylistatlantaregistration /priorityplaylistsoundstage 301
+/atxaustintexas2024 /past-event-atx-2024 301
+/priorityplaylistdazesummit1 /past-events 301
+/priorityplaylistwomen /priorityplaylistsoundstage 301
+/rl1radioservices /rl1radio 301
+/musicindustrymixer /events 301
+/loudafmusicstage /past-events 301
+/musicindustrymediamixer /events 301
+/miamiregister /events 301
+/collisioncoursebrooklyn /past-events 301
+/elevatedartsmusicfestival /past-events 301
+/rl1musicawards /past-events 301
+/atlantahempworldfestival /past-events 301
