@@ -57,6 +57,20 @@ document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (for
 });
 </script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+.rlo-plans{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:26px}
+.rlo-plan{display:flex;flex-direction:column}
+.rlo-plan .rlo-price{font-size:1.6rem;font-weight:800;color:var(--ink);margin:2px 0 12px}
+.rlo-plan .rlo-price span{display:block;font-size:.85rem;font-weight:600;color:var(--muted);margin-top:4px}
+.rlo-plan ul{flex:1}
+.rlo-plan .btn{margin-top:8px;text-align:center}
+.rlo-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.rlo-stat{border:1px solid var(--line);background:#fff;padding:18px 12px;text-align:center}
+.rlo-stat-num{display:block;font-size:1.5rem;font-weight:800;color:var(--ink);line-height:1.1}
+.rlo-stat-lab{display:block;margin-top:6px;font-size:.68rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:900px){.rlo-plans{grid-template-columns:repeat(2,1fr)}.rlo-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.rlo-plans{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -91,12 +105,70 @@ document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (for
 <main>
   <section class="page-banner">
     <div class="wrap">
-      <p class="eyebrow">RockLan One Radio - Get Your Music On The Radio</p>
-      <h1>Get Your Music On The Radio</h1>
-      <p class="lead">Submit your song for RL1 Radio rotation. Choose your Song Registration package on the form below.</p>
+      <p class="eyebrow">RockLan One Radio Submission</p>
+      <h1>Submit Your Music for Radio Rotation</h1>
+      <p class="lead">Introduce your record to the RL1 Radio programming team. Select the airplay plan that supports your release, then provide the information needed to review your music. Submissions are reviewed before rotation dates are confirmed. All approved airplay is tracked by Digital Radio Tracker and Mediabase.</p>
     </div>
   </section>
 
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Airplay Plans</p>
+      <h2>Choose Your Rotation</h2>
+      <div class="rlo-plans">
+        <div class="card rlo-plan">
+          <h3>Light Rotation</h3>
+          <p class="rlo-price">$29.99 <span>per week. Cancel anytime.</span></p>
+          <ul>
+            <li>5 to 10 Mediabase spins per week</li>
+            <li>Airplay Card and spin report</li>
+            <li>Weekly report</li>
+          </ul>
+          <a class="btn btn-red" href="https://square.link/u/Ieo9c9pk" target="_blank" rel="noopener">Start Light Rotation</a>
+        </div>
+        <div class="card rlo-plan">
+          <h3>Medium Rotation</h3>
+          <p class="rlo-price">$50 <span>per week. Cancel anytime.</span></p>
+          <ul>
+            <li>10 to 15 Mediabase spins per week</li>
+            <li>Priority queue placement</li>
+            <li>Airplay Card and spin report</li>
+            <li>Weekly report</li>
+          </ul>
+          <a class="btn btn-red" href="https://square.link/u/ChDYpYbs" target="_blank" rel="noopener">Start Medium Rotation</a>
+        </div>
+        <div class="card rlo-plan">
+          <h3>Power Rotation</h3>
+          <p class="rlo-price">$90 <span>per week. Cancel anytime.</span></p>
+          <ul>
+            <li>15 to 20 Mediabase spins per week</li>
+            <li>Top 10 chart eligibility</li>
+            <li>Airplay Card and spin report</li>
+            <li>Press Release</li>
+          </ul>
+          <a class="btn btn-red" href="https://square.link/u/o8jrKzEW" target="_blank" rel="noopener">Start Power Rotation</a>
+        </div>
+        <div class="card rlo-plan">
+          <h3>Label Deal</h3>
+          <p class="rlo-price">$1,000 <span>one-time for 12 weeks of Power Rotation.</span></p>
+          <ul>
+            <li>Power rotation every week for 3 months</li>
+            <li>Monthly Mediabase reports</li>
+            <li>Airplay Card and spin report</li>
+            <li>Press Release and Social Push</li>
+          </ul>
+          <a class="btn btn-red" href="https://square.link/u/muLqZ6mo" target="_blank" rel="noopener">Start The Label Deal</a>
+        </div>
+      </div>
+      <div class="rlo-stats">
+        <div class="rlo-stat"><span class="rlo-stat-num">19,621</span><span class="rlo-stat-lab">Total listeners per month</span></div>
+        <div class="rlo-stat"><span class="rlo-stat-num">2,183</span><span class="rlo-stat-lab">Unique listeners per month</span></div>
+        <div class="rlo-stat"><span class="rlo-stat-num">4,069</span><span class="rlo-stat-lab">Fans on the station email list</span></div>
+        <div class="rlo-stat"><span class="rlo-stat-num">24/7</span><span class="rlo-stat-lab">Broadcasting every day</span></div>
+      </div>
+    </div>
+  </section>
   <section>
     <div class="wrap">
       <div class="form-wrap">
@@ -107,7 +179,8 @@ document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (for
 <input type="hidden" name="_captcha" value="true">
 <input type="hidden" name="_next" value="https://www.rocklanone.com/rl1radiosubmission">
 <input type="text" name="_honey" style="display:none">
-<div class="section-head">RockLan One Radio (RL1 Radio) - Music Submission</div>
+<div class="section-head">Submit Your Track</div>
+<p class="form-intro">Complete the artist and song information, select your desired rotation and submit your record for programming review. Provide current contact details so the team can communicate the next steps.</p>
 <label for="f-Artist Name">Artist Name <span class="req">*</span></label><input type="text" id="f-Artist Name" name="Artist Name" required>
 <label for="f-Instagram">Instagram <span class="req">*</span></label><input type="text" id="f-Instagram" name="Instagram" required>
 <label for="f-Email">Email <span class="req">*</span></label><input type="email" id="f-Email" name="Email" required>
@@ -119,30 +192,30 @@ document.querySelectorAll('form[action*="rocklan-forms"]').forEach(function (for
 <label><input type="radio" name="Music Genre" value="Pop" required> Pop</label>
 <label><input type="radio" name="Music Genre" value="Alternative" required> Alternative</label>
 </div>
-<label>Artist <span class="req">*</span></label><div class="options">
+<label>Artist or Label Status <span class="req">*</span></label><div class="options">
 <label><input type="radio" name="Artist" value="Self (Independent)" required> Self (Independent)</label>
 <label><input type="radio" name="Artist" value="Independent Label / Management" required> Independent Label / Management</label>
 <label><input type="radio" name="Artist" value="Major Label" required> Major Label</label>
 </div>
 <label for="f-Song Title">Song Title <span class="req">*</span></label><input type="text" id="f-Song Title" name="Song Title" required>
-<label for="f-Date Released">Date Released <span class="req">*</span></label><input type="text" id="f-Date Released" name="Date Released" required>
-<label>Is Song Available On Spotify <span class="req">*</span></label><div class="options">
+<label for="f-Date Released">Release Date <span class="req">*</span></label><input type="text" id="f-Date Released" name="Date Released" required>
+<label>Is the record available on Spotify? <span class="req">*</span></label><div class="options">
 <label><input type="radio" name="Is Song Available On Spotify" value="Yes. The Song Is On Spotify" required> Yes. The Song Is On Spotify</label>
 <label><input type="radio" name="Is Song Available On Spotify" value="No" required> No</label>
 </div>
-<label>Is Song Available On Apple Music? <span class="req">*</span></label><div class="options">
+<label>Is the record available on Apple Music? <span class="req">*</span></label><div class="options">
 <label><input type="radio" name="Is Song Available On Apple Music?" value="Yes. The Song Is On Apple Music" required> Yes. The Song Is On Apple Music</label>
 <label><input type="radio" name="Is Song Available On Apple Music?" value="No" required> No</label>
 </div>
-<label>Song Registration <span class="req">*</span></label><div class="options">
-<label><input type="radio" name="Song Registration" value="$29.99/week - Light Rotation - (5-10 Spins Per Week)" required> $29.99/week - Light Rotation - (5-10 Spins Per Week)</label>
-<label><input type="radio" name="Song Registration" value="$50/week - Medium Rotation - (10-15 Spins Per Week)" required> $50/week - Medium Rotation - (10-15 Spins Per Week)</label>
-<label><input type="radio" name="Song Registration" value="$90/week - Power Rotation - (15-20 Spins Per Week)" required> $90/week - Power Rotation - (15-20 Spins Per Week)</label>
-<label><input type="radio" name="Song Registration" value="$1,000 - Label Deal - (12 Weeks of Power Rotation)" required> $1,000 - Label Deal - (12 Weeks of Power Rotation)</label>
+<label>Select Your Rotation Plan <span class="req">*</span></label><div class="options">
+<label><input type="radio" name="Song Registration" value="$29.99/week - Light Rotation - (5-10 Spins Per Week)" required> Light Rotation, $29.99/week, 5 to 10 spins per week. Cancel anytime.</label>
+<label><input type="radio" name="Song Registration" value="$50/week - Medium Rotation - (10-15 Spins Per Week)" required> Medium Rotation, $50/week, 10 to 15 spins per week. Cancel anytime.</label>
+<label><input type="radio" name="Song Registration" value="$90/week - Power Rotation - (15-20 Spins Per Week)" required> Power Rotation, $90/week, 15 to 20 spins per week. Cancel anytime.</label>
+<label><input type="radio" name="Song Registration" value="$1,000 - Label Deal - (12 Weeks of Power Rotation)" required> Label Deal, $1,000 one-time, 12 weeks of Power Rotation.</label>
 </div>
-<label for="f-How Did You Hear About RockLan One Radio?">How Did You Hear About RockLan One Radio? <span class="req">*</span></label><input type="text" id="f-How Did You Hear About RockLan One Radio?" name="How Did You Hear About RockLan One Radio?" required>
+<label for="f-How Did You Hear About RockLan One Radio?">How did you discover RL1 Radio? <span class="req">*</span></label><input type="text" id="f-How Did You Hear About RockLan One Radio?" name="How Did You Hear About RockLan One Radio?" required>
 <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
-<button type="submit" class="btn btn-red">Submit</button>
+<button type="submit" class="btn btn-red">Submit Your Music</button>
 </form>
       </div>
     </div>
