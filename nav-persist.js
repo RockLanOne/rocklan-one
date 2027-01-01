@@ -151,9 +151,12 @@
     for (i = 0; i < toRun.length; i++) runInlineScript(toRun[i]);
   }
 
+  var lastUrl = location.href;
+
   function navigate(url, push, restoreScroll) {
     if (navigating) return;
     navigating = true;
+    lastUrl = url;
     scrollPos[location.href] = window.scrollY || 0;
     var done = function () { navigating = false; };
     var fail = function () { done(); location.href = url; };
@@ -199,6 +202,17 @@
   });
 
   window.addEventListener('popstate', function () {
+    // A same-page anchor click (and Back or Forward between two hash
+    // states of the same page) fires popstate too. Swapping the page
+    // for it throws the reader back to the top, so let the browser
+    // handle hash-only changes natively and scroll to the anchor.
+    var prev = lastUrl;
+    lastUrl = location.href;
+    try {
+      var a = new URL(prev);
+      var b = new URL(location.href);
+      if (a.pathname === b.pathname && a.search === b.search) return;
+    } catch (e) {}
     navigate(location.href, false, true);
   });
 
