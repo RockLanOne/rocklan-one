@@ -47,7 +47,7 @@ a{color:inherit;}
   display:flex;align-items:center;justify-content:space-between;
   height:64px;
 }
-.brand img{height:40px;width:auto;}
+.brand img{height:56px;width:auto;}
 .menu-btn{
   font-family:'Montserrat',Arial,sans-serif;
   font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
