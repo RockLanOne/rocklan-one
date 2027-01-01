@@ -29,3 +29,7 @@
 /elevatedartsmusicfestival /past-events 301
 /rl1musicawards /past-events 301
 /atlantahempworldfestival /past-events 301
+
+# Careers rebuild, January 1, 2027: the Join The Team intake was
+# replaced by the Professional and Internship application paths.
+/jointheteam /career 301
