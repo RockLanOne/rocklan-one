@@ -180,7 +180,7 @@ gtag('config', 'G-T893PP3RGW');
             <li>Host verbal endorsement</li>
             <li>5 free Mediabase spins included</li>
           </ul>
-          <a class="btn btn-red" href="https://square.link/u/2pb79yGf" target="_blank" rel="noopener">Start Show Sponsorship</a>
+          <a class="btn btn-red" href="#sponsorForm" data-sponsor-pick="show">Apply for Show Sponsorship</a>
         </div>
         <div class="card rlo-plan">
           <h3>Station Presenting Sponsor</h3>
@@ -191,7 +191,7 @@ gtag('config', 'G-T893PP3RGW');
             <li>Weekly social features and homepage placement</li>
             <li>20 free Mediabase spins included</li>
           </ul>
-          <a class="btn btn-red" href="https://square.link/u/ImAXvZKd" target="_blank" rel="noopener">Start Presenting Sponsorship</a>
+          <a class="btn btn-red" href="#sponsorForm" data-sponsor-pick="presenting">Apply as Presenting Sponsor</a>
         </div>
       </div>
     </div>
@@ -237,6 +237,17 @@ gtag('config', 'G-T893PP3RGW');
   var radios = document.querySelectorAll('[name="Sponsorship Package"]');
   if (radios[idx]) { radios[idx].checked = true; }
 })();
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var t = e.target && e.target.closest ? e.target.closest('[data-sponsor-pick]') : null;
+  if (!t) return;
+  var idx = t.getAttribute('data-sponsor-pick') === 'presenting' ? 1 : 0;
+  var radios = document.querySelectorAll('[name="Sponsorship Package"]');
+  if (radios[idx]) { radios[idx].checked = true; }
+  var formSec = document.getElementById('sponsorForm');
+  if (formSec) { e.preventDefault(); formSec.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+});
 </script>
 <script>
 (function () {
